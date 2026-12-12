@@ -1,0 +1,4810 @@
+# 常用國字標準字體表
+# character <TAB> compressed spellings [<TAB> 廣韻 glyph, when the reading is taken from a variant form]
+一	qit
+丁	tẽg teg
+七	ṯit
+三	sam sams
+下	hãq hãs
+丈	djãgq
+上	djagq djags
+丑	ŧjṽwq
+丐	kaz
+不	pjvw pjvwq pjvt
+丙	pjãgq
+世	šjez
+丕	ꝑĩ
+且	ţjo ṯjaq
+丘	ꝁjvw
+丞	djvg djvgs
+丟	-
+並	begq
+丫	qã
+中	trjug trjugs
+串	kwãns
+丸	hwan
+凡	bjam
+丹	tan
+主	tjuq
+乃	nvjq
+久	kjvwq
+么	qew	幺
+之	tjv
+尹	yinq
+乍	ḑãs
+乏	bjap
+乎	hu
+乒	-
+乓	-
+乖	kwẽj
+乘	žjvg žjvgs
+乙	qĩt
+九	kjvwq
+也	jaq
+乞	ꝁjvt
+乩	kej	卟
+乳	njuq
+乾	kan cjẽn
+亂	lwans
+了	lewq
+予	jo joq
+事	ţjṽs ḑjṽs
+二	nis
+于	hju
+云	hyvn
+井	ţjegq
+互	hus
+五	guq
+亙	kvgs
+些	sja sejs sas
+亞	qãs
+亟	ꝁjvs kjvk
+亡	mjag
+交	kãw
+亦	jek
+亥	hvjq
+亨	xãg ꝑãg xjagq
+享	xjagq	亯
+京	kjãg
+亭	deg
+亮	ljags
+人	nin
+仁	nin
+什	dip
+仃	teg
+仆	ꝑjus ꝑjvws ꝑvws bvk
+仇	cjvw
+仍	njvg
+今	kĩm
+介	kẽjs
+仄	ţjṽk
+以	jvq
+付	pjus
+仔	ţjv ţjvq
+仕	ḑjṽq
+他	ŧa
+仗	djãgq djãgs
+代	dvjs
+令	ljen ljeg leg ljegs legs
+仙	sjen
+仞	nins
+仿	ꝑjagq
+伉	ꝁags
+伙	-
+伊	qi
+伕	pju	夫
+伍	guq
+伐	bjat
+休	xjvw
+伏	bjvws bjuk
+仲	drjugs
+件	cjẽnq
+任	nim nims
+仰	gjagq gjags
+仳	bi ꝑjeq bĩq
+份	pĩn
+企	ꝁjeq ꝁjes
+位	hyĩs
+住	drjus trjus
+佇	djõq
+佗	da ŧa
+佞	negs
+伴	banq bans
+佛	bjvt
+何	ha haq
+估	kuq
+佐	ţas
+佑	hjvws
+伽	cja
+伺	sjv sjvs
+伸	šin
+佃	den dens
+佔	tem
+似	zjvq
+但	dan danq dans
+佣	jogs	用
+作	ţus ţas ţak
+你	njṽq	伱
+伯	pãk
+低	tej
+伶	leg
+余	jo dja
+佝	xvws
+佯	jag ḑjag
+依	qjvj
+侍	djvs
+佳	kẽ
+使	sjṽq sjṽs
+佬	-
+供	kjog kjogs
+例	ljez
+來	lvj
+侃	ꝁanq ꝁans
+佰	mãk
+併	pjegq begq pjegs
+侈	ŧjeq
+佩	bvjs
+佻	ŧew dew
+侖	lyin
+佾	it
+侏	tju
+信	sins
+侵	ṯim
+侯	hvw
+便	bjen bjens
+俠	hep
+俑	ŧug jogq
+俏	ṯjews
+保	pawq
+促	ṯjok
+侶	ljoq
+俘	ꝑju
+俟	cjvj zjṽq
+俊	ţyins
+俗	zjok
+侮	mjuq
+俐	-
+俄	ga
+係	kejs
+俚	ljvq
+俎	ţjõq
+俞	ju ŧjṽws
+倌	kwan kwãns
+倍	bvjq
+倣	pjagq
+俯	pjuq
+倦	cyẽns
+倥	ꝁug ꝁugq ꝁugs
+俸	pugq bjogs
+倩	ṯens ṯjegs
+倖	hẽgq
+倆	-
+值	djṽs
+借	ţjas ţjek
+倚	qjẽq qjẽs
+倒	tawq taws
+們	-
+俺	qjẽms qjams
+倀	ŧjãg tãgs
+倔	cyvt
+倨	kjos
+俱	kju
+倡	ŧjag ŧjags
+個	kas
+候	hvws
+倘	ŧagq	儻
+俳	bẽj
+修	sjvw
+倭	qyẽ qwa qwaq
+倪	gej
+俾	pjeq
+倫	lyin
+倉	ṯag
+偺	-
+偽	gyẽs	僞
+停	deg
+假	kãq kãs
+偃	qjanq
+偌	njak	惹
+做	-
+偉	hyvjq
+健	cjans
+偶	gvwq gvws
+偎	qwvj
+偕	kẽj
+偵	ŧjẽg tãgs ŧjẽgs
+側	ţjṽk
+偷	ŧvw
+偏	ꝑjen ꝑjens
+倏	šjuk
+傢	-
+傍	bag bags
+傅	pjus
+備	bĩs
+傑	cjẽt
+傀	kwvj ꝁwvjq
+傖	ḑãg
+傘	sanq
+傭	jog ŧjõg
+債	ţẽs ţẽk
+傲	gaws
+傳	dyẽn dyẽns tyẽns
+僅	cĩns
+傾	ꝁyeg
+催	ṯwvj
+傷	šjag šjags
+傻	swãq swãs
+傯	ţugq ţugs
+僧	svg
+僮	dug
+僥	gew
+僖	xjv
+僭	ţems
+僚	lew ljewq
+僕	buk bok
+像	zjagq
+僑	cjẽw
+僱	kus	雇
+億	qjvk
+儀	gjẽ
+僻	ꝑjek ꝑek
+僵	kjag
+價	kãs
+儂	nog
+儈	kwaz
+儉	cjẽmq
+儒	nju
+儘	-
+儔	djṽw daws
+儐	pin pins
+優	qjvw
+償	djag djags
+儡	lwvj lwvjq
+儲	djõ
+儷	lejs
+儼	gjamq
+兀	gwvt
+元	gyan
+允	yinq
+充	ŧjug
+兄	xyãg
+光	kwag kwags
+兇	xjog xjogq
+兆	djẽwq
+先	sen sens
+兌	dwaz
+克	ꝁvk
+兕	ziq
+免	mjẽnq
+兔	ŧus
+兒	nje gej
+兗	yenq
+兜	tvw
+兢	kjvg
+入	nip
+內	nwvjs
+全	ḑyen
+兩	ljagq ljags
+八	pẽt
+六	ljuk
+兮	hej
+公	kug
+共	kjog cjogs
+兵	pjãg
+具	cjus
+其	cjv kjv
+典	tenq
+兼	kem kems
+冀	kĩs
+冉	njem njemq
+冊	ṯẽk
+再	ţvjs
+冒	maws mvk
+冑	djṽws
+冕	mjẽnq
+最	ţwaz
+冗	njogq	宂
+冠	kwan kwans
+冤	qyan
+冥	meg
+冢	tjõgq
+冬	tog
+冰	pjṽg
+冶	jaq
+冷	leg lãgq legq
+冽	ljet
+凍	tug tugs
+凌	ljvg
+准	tyinq
+凋	tew
+凜	cĩm limq
+凝	gjvg gjvgs
+几	kĩq
+凰	hwag
+凱	ꝁvjq
+凳	tvgs
+凶	xjog
+凹	qẽp
+出	ŧyis ŧyit
+凸	dwvt det
+函	hvm hẽm
+刀	taw
+刁	tew
+刃	nins
+分	pjvn bjvns
+切	ṯejs ṯet
+刈	gjaz
+刊	ꝁan
+列	trju ljet
+刑	heg
+划	hwã kwaq kwas
+刎	mjvnq
+別	bjẽt pjẽt
+判	ꝑans
+利	lis
+刪	sãn
+刨	bãw bãws	鉋
+刻	ꝁvk
+券	ꝁyans
+刷	swãt syẽt
+刺	ṯjes ṯjek
+到	taws
+刮	kwãt
+制	tjez
+剁	twas
+剎	ṯãt	刹
+剃	ŧejs
+削	sjak
+前	ḑen
+剌	lat
+剋	ꝁvk
+則	ţvk
+剖	ꝑjuq ꝑvwq
+剜	qwan
+剔	ŧek
+剛	kag
+剝	põk
+剪	ţjenq
+副	ꝑjvws ꝑjuk ꝑjṽk
+割	kat
+剴	kvj gvj
+創	ṯjãg ṯjãgs
+剩	žjvgs
+剿	ţjewq
+剷	ṯẽnq	剗
+剽	bjew ꝑjews
+劃	hwẽk xwẽk
+劇	cjãk
+劈	ꝑek
+劉	ljvw
+劍	kjams	劒
+劑	ţye ḑejs
+力	ljvk
+加	kã
+功	kug
+劣	lyet
+劫	kjap
+助	ḑjõs
+努	nuq
+劬	cju
+劾	ꝁẽjs hvjs hvk
+勇	jogq
+勉	mjẽnq
+勃	bvt
+勁	kjegs
+勒	lvk
+務	mjus
+勘	ꝁvms
+動	dugq
+勞	law laws
+勝	šjvg šjvgs
+勛	xyvn
+募	mus
+勦	ḑãw ţjewq
+勤	cjvn
+勢	šjez
+勵	ljez
+勸	ꝁyans
+勻	yin
+勾	kvw kjus kvws	句
+勿	mjvt
+包	pãw
+匆	ṯug	忩
+匈	xjog
+匍	bu
+匐	bjuk bvk
+匏	bãw
+匕	piq
+化	xwãs
+北	pvk
+匙	dje
+匝	ţvp	帀
+匡	ꝁyag
+匠	ḑjags
+匣	hãp
+匪	pjvjq
+匯	ꝁwẽj hwvjq
+匱	cyĩs
+匹	ꝑit
+匿	njṽk
+區	ꝁju qvw
+匾	penq
+十	dip
+千	ṯen
+午	guq
+升	šjvg
+卅	svp sap
+仟	ṯen
+半	pans
+卉	xyvjq xyvjs
+卒	ţyit ṯwvt ţwvt
+協	hep
+卓	tõk
+卑	pje
+南	nvm
+博	pak
+卜	puk
+卞	bjẽns
+卡	-
+占	tjem tjems
+卦	kwẽs
+卯	mãwq
+卮	tje	巵
+印	qins
+危	gyẽ
+即	ţjvk
+卵	lwanq lwaq
+卷	cyẽn cyanq kyẽnq kyẽns
+卸	sjas
+卹	syit
+卻	kjak ꝁjak
+卿	ꝁjãg
+厄	qẽk
+厚	hvwq hvws
+原	gyan
+厝	ṯus ṯak
+厥	kyvt kyat
+厭	qjemq qjems qjep
+厲	ljez
+去	ꝁjoq ꝁjos
+參	sĩm ṯĩm ṯvm sam ṯvms
+又	hjvws
+叉	ṯẽ ṯã
+友	hjvwq
+及	cĩp
+反	ꝑjan pjanq
+取	ṯjuq ṯvwq
+叔	šjuk
+受	djvwq
+叛	bans
+叟	svwq
+曼	man mjans
+叢	ḑug
+口	ꝁvwq
+可	ꝁaq
+古	kuq
+右	hjvwq hjvws
+召	djẽws djews
+叮	teg
+叩	ꝁvwq
+叨	ŧaw
+叼	tew	凋
+司	sjv
+叵	ꝑaq
+叫	kews
+另	-
+只	tje tjeq
+史	sjṽq
+叱	ŧit
+台	jv ŧvj
+句	cju kvw kjus kvws
+叭	-
+吉	kit
+吏	ljvs
+同	dug
+吊	tews tek	弔
+吐	ŧuq ŧus
+吁	xju hjus
+吋	ṯwvns	寸
+各	kak
+向	šjags xjags
+名	mjeg
+合	hvp kvp
+吃	kjvt
+后	hvwq hvws
+吆	-
+吒	tãs
+吝	lins
+吭	hag hagq hags
+吞	ŧvn ŧen
+吾	gu gã
+否	bĩq pjvwq
+呎	-
+吧	ꝑã pã
+呆	gvj	獃
+呃	qẽjs qẽk	呝
+吳	gu
+呈	djẽg djẽgs
+呂	ljoq
+君	kyvn
+吩	ꝑvn ꝑvns	噴
+告	kaws kok
+吹	ŧye ŧyes
+吻	mjvnq
+吸	xĩp
+吮	žyinq ḑyenq
+吵	mjewq ṯãwq
+吶	nyẽt
+吠	bjaz
+吼	xvwq xvws
+呀	gã xã
+吱	ꝁjes
+含	hvm
+吟	gĩm gĩms
+味	mjvjs
+呵	xa xas
+咖	-
+呸	ꝑvjq	啡
+咕	-
+咀	ḑjoq ţjoq
+呻	šin
+呷	xãp
+咄	twvt twat
+咒	tjvws	呪
+咆	bãw
+呼	xu
+咐	pjus	付
+呱	ku
+呶	nãw
+和	hwa hwas
+咚	-
+呢	nĩ
+周	tjvw
+咋	ţãs ḑãk ţẽk
+命	mjãgs
+咎	kaw cjvwq
+咬	kãw qãw
+哀	qvj
+咨	ţi
+哎	-
+哉	ţvj
+咸	hẽm
+咦	xi
+咳	hvj
+哇	qẽ qwã
+哂	šinq
+咽	qen qens qet
+咪	-
+品	ꝑĩmq
+哄	hugs
+哈	gvp
+咯	ꝁãk	喀
+咫	tjeq
+咱	-
+咻	xjvw xjuq
+哨	sjew ṯjews
+唐	dag
+唁	gjẽns
+唷	hjuk	哊
+哼	-
+哥	ka
+哲	tjẽt
+唆	swa
+哺	bus
+唔	-
+哩	-
+哭	ꝁuk
+員	hyvn hyẽn hyvns
+唉	qvj qẽjq
+哮	xãw xãws
+哪	na naq nas	那
+哦	ga
+唧	ţit ţjvk
+商	šjag
+啪	-
+啦	-
+啄	tuk tõk
+啞	qãq qãs qãk qẽk
+啡	ꝑvjq
+啃	ꝁvnq ꝁẽnq	齦
+啊	-
+唱	ŧjags
+啖	damq dams
+問	mjvns
+啕	daw
+唯	yi yiq
+啤	-
+唸	tens tems
+售	djvws
+啜	tyẽz dyez ŧyet tyẽt dyet
+唬	xãs kwãk
+啣	hãm	銜
+唳	lejs let
+啻	šjes
+喀	ꝁãk
+喧	xyan
+啼	dej
+喊	xamq hẽmq xẽmq
+喝	qãz xat
+喘	ŧyenq
+喂	qyẽs	餧
+喜	xjvq
+喪	sag sags
+喔	qõk
+喇	-
+喋	dep tep dãp
+喃	nẽm
+喳	-
+單	tan djen djenq djens
+喟	ꝁyĩs ꝁwẽjs
+唾	ŧwas
+喲	-
+喚	xwans
+喻	jus
+喬	kjẽw cjẽw
+喱	-
+啾	ţjvw
+喉	hvw
+嗟	ţja
+嗨	-
+嗓	-
+嗦	-
+嗎	-
+嗜	dis
+嗇	sjṽk
+嗑	hap kap
+嗣	zjvs
+嗤	ŧjv
+嗯	-
+嗚	qu
+嗡	-
+嗅	xjvws	齅
+嗆	ṯjag	搶
+嗥	haw
+嗾	svwq svws ṯvws
+嘀	-
+嘛	-
+嘗	djag
+嗽	svws suk sõk
+嘔	qvw qvwq
+嘆	ŧan ŧans
+嘉	kã
+嘍	lvw lvwq
+嘎	kẽt
+嗷	gaw
+嘖	ţãk ḑẽk ţẽk
+嘟	-
+嘈	ḑaw
+嘮	ŧãw
+嘻	xjv
+嘹	lew lews
+嘲	tãw
+嘿	mvk	默
+嘩	xwã	譁
+噓	xjo xjos
+噎	qet
+噗	-
+噴	ꝑvn ꝑvns
+嘶	sej
+嘯	sews
+嘰	kjvj
+噙	-
+噫	qjv qẽjs
+噹	tag	當
+噩	gak
+噤	cĩmq cĩms
+噸	-
+嘴	ţyeq	觜
+噪	saws
+器	ꝁĩs
+噥	nog nõg
+噱	cjak
+噯	qjv qẽjs	噫
+噬	djez
+噢	qjuq qjuk
+嚎	haw	嗥
+嚀	neg
+嚐	djag	嘗
+嚅	nju
+嚇	xãs xãk
+嚏	tejs
+嚕	-
+嚮	xjagq xjags
+嚥	qens
+嚨	lug
+嚷	-
+嚶	qẽg
+嚴	gjam
+嚼	ḑjak
+囁	njep tjep
+囀	tyẽns
+囂	xjẽw
+囈	gjez
+囊	nag
+囉	la
+囌	-
+囑	tjok
+四	sis
+囚	zjvw
+因	qin
+回	hwvj
+囪	ṯug ṯõg
+困	ꝁwvns
+囤	dwvnq
+固	kus
+圃	puq pus
+圈	cyanq cyẽnq cyans
+國	kwvk
+圍	hyvj hyvjs
+園	hyan
+圓	hyẽn
+團	dwan
+圖	du
+土	ŧuq duq
+圳	kwenq	畎
+地	d'is
+在	ḑvjq ḑvjs
+圭	kwej
+圬	qu
+圯	jv
+坊	bjag pjag
+坑	ꝁãg
+址	tjvq
+坍	ŧam	㘱
+均	kyin
+坎	ꝁvmq
+圾	-
+坐	ḑwaq ḑwas
+坏	ꝑvj	坯
+垃	-
+坷	ꝁaq ꝁas
+坪	bjãg bjãgs
+坩	ꝁam
+坡	ꝑa
+坦	ŧanq
+坤	ꝁwvn
+坼	ŧãk
+垂	dye
+型	heg
+垠	gĩn gjvn gvn
+垣	hyan
+垢	kvwq
+城	djeg
+垮	-
+埂	kãg kãgq
+埔	-
+埋	mẽj
+埃	qvj
+域	hyṽk
+堅	ken
+堊	qak
+堆	twvj
+埠	bus	步
+埤	bje
+基	kjv
+堂	dag
+堵	tuq tjaq
+執	tip
+培	bvj bvwq
+堯	gew
+堪	ꝁvm
+場	djãg
+堤	dje tej tejq
+堰	qjanq qjans qjens
+報	paws
+堡	pawq
+塞	svjs svk
+塑	sus
+塘	dag
+塗	du dã
+塚	tjõgq
+塔	ŧap
+填	tĩn den tĩns dens
+塌	dap	闒
+塭	-
+塊	ꝁwvjs
+塢	quq
+塵	dĩn
+塾	djuk
+境	kjãgq
+墓	mus
+墊	tems dep
+塹	ṯjems
+墅	djoq
+墀	dĩ
+墟	ꝁjo
+增	ţvg ţvgs
+墳	bjvn bjvnq
+墜	dyĩs
+墮	xye dwaq ŧwaq
+壁	pek
+墾	ꝁvnq
+壇	dan
+壅	qjog qjogq qjogs
+壕	haw
+壓	qãp
+壑	xak
+壙	ꝁwags
+壘	lyiq
+壞	kwẽjs hwẽjs
+壟	ljogq	壠
+壢	lek	歷
+壤	njagq
+壩	pãs	垻
+士	ḑjṽq
+壬	nim
+壯	ţjãgs
+壹	qit
+壺	hu
+壽	djvwq djvws
+夏	hãq hãs
+夔	cyĩ
+夕	zjek
+外	gwaz
+夙	sjuk
+多	ta
+夜	jas
+夠	ꝁvw kvw
+夥	hwẽq hwaq
+夢	mjug mjugs
+夤	in
+大	daz das
+天	ŧen
+夫	bju pju
+太	ŧaz
+夭	qjẽw qjẽwq qawq
+央	qjag
+失	šit
+夷	i
+夸	ꝁwã
+夾	kẽp
+奉	bjogq
+奇	cjẽ kjẽ
+奈	naz nas
+奄	qjẽmq
+奔	pvn pvns
+奕	jek
+契	ꝁejs ꝁjvt ꝁet
+奏	ţvws
+奎	ꝁwej
+奐	xwans
+套	ŧawq
+奘	ḑagq ḑags
+奚	hej
+奢	šja
+奠	dens tegs
+奧	qaws
+奪	dwat
+奩	ljem	匳
+奮	pjvns
+女	njõq njõs
+奴	nu
+奶	nejq nẽq	嬭
+妄	mjags
+奸	kan
+妃	ꝑjvj ꝑvjs
+好	xawq xaws
+她	-
+如	njo njos
+妁	tjak djak
+妝	ţjãg
+妒	tus
+妨	ꝑjag ꝑjags
+妞	-
+妣	piq
+妙	mjews
+妖	qjẽw
+妍	gen
+妤	jo
+妓	kjẽ cjẽq
+妊	nims
+妥	ŧwaq
+妾	ṯjep
+妻	ṯej ṯejs
+委	qyẽ qyẽq
+妹	mvjs
+妮	-
+姑	ku
+姆	mvws
+姐	ţjaq
+姍	san
+始	šjvq
+姓	sjegs
+姊	ţiq
+妯	ŧjṽw drjuk
+妳	nejq nẽq	嬭
+姒	zjvq
+姜	kjag
+姘	ꝑẽg ꝑeg
+姿	ţi
+姣	hãw kãwq
+姨	i
+娃	qẽ
+姥	muq
+姪	dĩt det
+姚	jew
+姦	kãn
+威	qyvj
+姻	qin
+娑	sa saq
+娘	njãg
+娜	naq
+娟	qyen
+娛	gju gus
+娓	mjvjq mĩs
+姬	jv kjv
+娠	šin tins
+娣	dejq dejs
+娩	mjanq mjẽnq mjvns mjans
+娥	ga
+娌	ljvq
+娶	sju ṯjus
+婁	lju lvw
+婉	qyanq
+婦	bjvwq
+婪	lvm
+婀	qa qaq	妸
+娼	ŧjag	倡
+婢	bjeq
+婚	xwvn
+婆	ba
+婊	-
+婷	deg	娗
+媚	mĩs
+婿	sejs	壻
+媒	mvj
+媛	hyan hyẽns
+嫁	kãs
+嫉	ḑis ḑit
+嫌	hem
+媾	kvws
+媽	muq
+媼	qawq
+媳	-
+嫂	sawq
+媲	ꝑejs
+嫡	tãk tek
+嫦	-
+嫩	nwvns
+嫗	qjus
+嫖	ꝑjew ꝑjews
+嫘	lyi	𡤯
+嫣	xjẽn qjẽn qjẽnq qjans
+嬉	xjv xjvs
+嫻	hẽn	嫺
+嬋	djen
+嫵	mjuq
+嬌	kjẽw cjẽw kjẽwq
+嬝	newq	㜵
+嬴	jeg
+嬰	qjeg
+嬪	bin
+嬤	ma	𡡉
+嬸	-
+孀	sjãg
+子	ţjvq
+孑	kjet
+孓	-
+孔	ꝁugq
+孕	jvgs
+字	ḑjvs
+存	ḑwvn
+孝	xãws
+孜	ţjv
+孚	ꝑju
+孟	mãgs
+孤	ku
+季	kyis
+孩	hvj
+孫	swvn
+孰	djuk
+孳	ţjv ḑjvs
+孱	ḑẽn ḑjẽn ḑẽnq
+孵	ꝑju
+學	hõk
+孺	njus
+孽	gjẽt	㜸
+孿	-
+它	ŧa
+宇	hjuq
+守	šjvwq šjvws
+宅	dãk
+安	qan
+完	hwan
+宋	sogs
+宏	hwẽg
+宗	ţog
+定	degs tegs
+官	kwan
+宜	gjẽ
+宙	djṽws
+宛	qyan qyanq
+宣	syen
+宦	hwãns
+室	šit
+客	ꝁãk
+宥	hjvws
+宰	ţvjq
+害	haz
+家	kã
+宴	qenq qens
+宮	kjug
+宵	sjew
+容	jog
+宸	din
+寇	ꝁvws
+寅	i in
+寄	kjẽs
+寂	ḑek
+宿	sjvws sjuk
+密	mĩt
+寒	han
+富	pjvws
+寓	gjus
+寐	mis
+寞	mak
+寧	neg
+寡	kwãq
+寥	lew lek
+實	žit
+寨	ḑãz svk
+寢	ṯimq
+寤	gus
+察	ṯẽt
+寮	lew
+寬	ꝁwan
+審	šimq
+寫	sjaq
+寵	ŧjõgq
+寶	pawq
+寸	ṯwvns
+寺	zjvs
+封	pjog pjogs
+射	jas žjas jek žjek
+尉	qyvjs qyvt
+專	tyen
+將	ţjag ţjags
+尊	ţwvn
+尋	zim
+對	twvjs
+導	daws
+小	sjewq
+少	šjewq šjews
+尖	ţjem
+尚	djag djags
+尤	hjvw
+尬	kẽjs
+就	ḑjvws
+尷	kẽm	尲
+尸	ši
+尺	ŧjek
+尼	nĩ
+局	cjok
+屁	ꝑis
+尿	news
+尾	mjvjq
+屈	kyvt ꝁyvt
+居	kjv kjo
+屆	kẽjs
+屎	xi šiq
+屏	pjeg beg pjegq
+屍	ši šis
+屋	quk
+屑	swvt set
+展	tjẽnq
+屐	cjãk
+屠	djõ du
+屜	ŧejs	𡲕
+屢	ljus
+層	ḑvg
+履	liq
+屬	tjok djok
+屯	tyĩn dwvn
+山	sẽn
+屹	gjvt
+岐	cje
+岑	ḑĩm
+岔	-
+岌	gĩp
+岷	mĩn
+岡	kag
+岸	gans
+岩	gãm	巖
+岫	zjvws
+岱	dvjs
+岳	gõk
+峙	djṽq
+峭	ṯjews
+峽	hẽp
+峻	syins
+峪	-
+峨	ga
+峰	ꝑjog	峯
+島	tawq
+崁	-
+崇	ḑrjug
+崆	ꝁug ꝁõg
+崎	ꝁjẽ cjvj
+崛	cyvt gyvt
+崖	gjẽ gẽ
+崢	ḑãg ḑẽg
+崑	kwvn	崐
+崩	pvg
+崔	ṯwvj ḑwvj
+崙	lwvn	崘
+嵌	ꝁãm ḑamq
+嵐	lvm
+嵩	sjug
+嶄	ḑãm ḑẽmq	嶃
+嶇	ꝁju
+嶝	tvgs
+嶼	zjoq
+嶺	ljegq
+嶽	gõk
+巍	gyvj
+巔	ten
+巒	lwan
+巖	gãm
+川	ŧyen
+州	tjvw
+巢	ḑãw ḑãws
+工	kug
+巨	cjoq
+巧	ꝁãwq ꝁãws
+左	ţaq ţas
+巫	mju
+差	ṯjẽ ṯẽ ṯẽj ṯã ṯẽs
+己	kjvq
+已	jvq jvs
+巳	zjvq
+巴	pã
+巷	hõgs
+巽	swvns
+巾	kĩn
+市	djvq
+布	pus
+帆	bjam bjams
+希	xjvj
+帘	ḑĩn ljem
+帚	tjvwq
+帖	ŧep
+帕	mãt
+帛	bãk
+帑	nu ŧagq
+帝	tejs
+帥	syĩs syĩt
+席	zjek
+師	sĩ
+常	djag
+帶	taz
+帳	tjãgs
+帷	hyĩ
+幅	pjuk pjṽk
+帽	maws
+幀	tãgs	㡧
+幌	hwagq
+幛	-
+幣	bjez
+幕	mak
+幗	kwvjs kwẽk
+幔	mans
+幢	dõg dõgs
+幟	šjvs ŧjvs
+幫	pag
+干	kan
+平	bjen bjãg
+并	pjeg pjegs
+年	nen
+幸	hẽgq
+幹	kans
+幻	hwẽns
+幼	qiws
+幽	qiw
+幾	cjvj kjvj kjvjq cjvjs
+序	zjoq
+庇	pis
+床	ḑjãg
+庚	kãg
+店	tems
+府	pjuq
+底	tejq
+庖	bãw
+庠	zjag
+度	dus dak
+庫	ꝁus
+庭	deg
+座	ḑwas
+康	ꝁag
+庸	jog
+庶	šjos tjos
+庵	qvm qvp
+庾	juq
+廊	lag
+廁	ṯjṽs
+廂	sjag
+廉	ljem
+廈	hãq
+廓	ꝁwak
+廖	lew ljvws
+廢	pjaz
+廚	drju
+廟	mjẽws
+廝	sje
+廣	kwagq
+廠	ŧjagq ŧjags
+龐	bõg
+廬	ljo
+廳	ŧeg
+廷	deg degs
+延	jen jens
+建	kjans
+廿	nip
+弁	bjẽns
+弄	lugs
+弈	jek
+弊	bjez
+式	šjvk
+弒	šjvs	弑
+弓	kjug
+弔	tews tek
+引	inq ins
+弘	hwvg
+弗	pjvt
+弛	šjeq
+弟	dejq dejs
+弦	hen
+弧	hu
+弩	nuq
+弭	mjeq
+弱	njak
+張	tjãg tjãgs
+強	cjag
+弼	bĩt
+彆	pjez
+彈	dan dans
+彌	mje
+彎	qwãn
+彗	zyis hyẽz zyez
+彙	hyvjs
+彞	-
+彤	dog
+形	heg
+彥	gjẽns
+彬	pĩn
+彩	ṯvjq
+彫	tew
+彭	bãg
+彰	tjag
+影	qjãgq
+彷	bag ꝑjagq
+役	yek
+往	hyagq
+征	tjeg
+彿	ꝑjvt
+彼	pjẽq
+很	hvnq
+待	dvjq
+徊	hwvj
+律	lyit
+徇	zyins
+後	hvwq hvws
+徒	du
+徑	kegs
+徐	zjo
+得	tvk
+徙	sjeq
+從	ḑjog ṯjog ḑjogs
+徘	bvj
+御	gjos
+復	bjvws bjuk
+循	zyin
+徨	hwag
+徬	bags
+微	mjvj
+徹	djẽt ŧjẽt
+德	tvk
+徵	tjṽg tjṽq
+徽	xyvj
+心	sim
+必	pit
+忙	mag
+忖	ṯwvnq
+忘	mjag mjags
+忌	cjvs
+志	tjvs
+忍	ninq
+忱	dim
+快	ꝁwãz
+忝	ŧemq ŧems
+忠	trjug
+忽	xwvt
+念	nems
+忿	ꝑjvnq ꝑjvns
+怏	qjagq qjags
+怔	tjeg
+怯	ꝁjap
+怵	ŧyĩt
+怖	ꝑus
+怪	kwẽjs
+怕	ꝑãs ꝑãk
+怡	jv
+性	sjegs
+怒	nuq nus
+思	sjv sjvs
+怠	dvjq
+急	kĩp
+怎	-
+怨	qyan qyans
+恍	kwag
+恰	ꝁẽp
+恨	hvns
+恢	ꝁwvj
+恆	hvg
+恃	djvq
+恬	dem
+恫	ŧug dugs
+恪	ꝁak
+恤	syit
+恙	jags
+恣	ţis
+恥	ŧjṽq
+恐	ꝁjogq ꝁjogs
+恕	šjos
+恭	kjog
+恩	qvn
+息	sjvk
+悄	ṯjewq
+悟	gus
+悚	sjogq
+悍	hans
+悔	xwvjq xwvjs
+悌	dejq dejs
+悅	yet
+悖	bvjs bvt
+恿	jogq
+患	hwãns
+悉	sit
+悠	jvw
+您	-
+惋	qwans
+悴	ḑyis
+惦	-
+悽	ṯej
+情	ḑjeg
+悻	hegq	𢙼
+悵	ŧjãgs
+惜	sjek
+悼	daws
+惘	mjagq
+惕	ŧek
+惆	ŧjṽw ꝁĩw
+惟	yi
+悸	cyis
+惚	xwvt
+惑	hwvk
+惡	qu qus qak
+悲	pĩ
+悶	mvns
+惠	hwejs
+愜	ꝁep
+愣	lvg	楞
+惺	seg sjegq
+愕	gak
+惰	dwaq dwas
+惻	ṯjṽk
+惴	tyes
+慨	ꝁvjs
+惱	nawq
+愎	bjṽk
+惶	hwag
+愉	ju
+愀	ṯjewq ḑjvwq
+愚	gju
+意	qjvs
+慈	ḑjv
+感	kvmq
+想	sjagq
+愛	qvjs
+惹	njaq njak
+愁	ḑjṽw
+愈	juq
+慎	dins
+慌	xwagq
+慄	lit
+慍	qyvns
+愾	xjvjs ꝁvjs
+愴	ṯjãgq ṯjãgs
+愧	kyĩs
+慇	qjvn
+愿	gyans
+態	ŧvjs
+慷	ꝁagq
+慢	mãns
+慣	kwãns
+慟	dugs
+慚	ḑam
+慘	ṯvmq
+慶	ꝁjãgs
+慧	hwejs
+慮	ljos
+慝	ŧvk
+慕	mus
+憂	qjvw
+慼	ṯek
+慰	qyvjs
+慫	sjogq
+慾	jok
+憧	ŧjog dõgs
+憐	len
+憫	mĩnq
+憎	ţvg
+憬	kyãgq
+憚	dans
+憤	bjvnq
+憔	ḑjew
+憲	xjans
+憑	bjṽg
+憩	ꝁjẽz
+憊	bẽjs
+懍	limq
+憶	qjvk
+憾	hvms
+懂	tugq	𢤦
+懊	qawq qaws qjuk
+懈	kẽs
+應	qjvg qjvgs
+懇	ꝁvnq
+懦	nju
+懣	mvnq manq mvns
+懲	djṽg
+懷	hwẽj
+懶	lanq
+懵	mugq mvgs
+懸	hwen
+懺	ṯãms
+懼	cjus
+懾	tjep
+懿	qĩs
+戀	lyens
+戈	kwa
+戊	mvws
+戎	njug
+戌	syit
+戍	šjus
+成	djeg
+戒	kẽjs
+我	gaq
+或	hwvk
+戕	ka ḑjag ţag
+戚	ṯek
+戛	kẽt
+戟	kjãk
+戡	ꝁvm tĩmq
+戢	ţĩp
+截	ḑet
+戮	ljuk
+戰	tjens
+戲	xjẽ xu xjẽs
+戴	tvjs
+戳	-
+戶	huq
+房	bjag bag
+戾	lejs let
+所	sjõq
+扁	ꝑjen penq benq bjenq
+扇	šjen šjens
+扈	huq
+扉	pjvj
+手	šjvwq
+才	ḑvj
+扎	ţẽt
+打	t'ãgq tegq
+扔	njvg njvgs
+扒	pẽjs pẽt pjẽt
+扣	ꝁvwq ꝁvws
+扛	kõg
+托	ŧak	拓
+抄	ṯãw ṯãws
+抗	hag ꝁags
+抖	tvwq
+技	cjẽq
+扶	bju pju
+抉	kwet qwet
+扭	njṽwq tjṽwq
+把	pãq
+扼	qẽk	㧖
+找	-
+批	ꝑej
+扳	pãn ꝑãn
+抒	zjoq žjoq
+扯	ŧjaq	撦
+折	dej tjet djet
+扮	pjvn kẽt pjvnq bjvnq pẽns
+投	dvw
+抓	ţãw ţãwq ţãws
+抑	qjṽk
+承	djvg
+拉	lvp
+拌	ꝑan banq
+拄	trjuq
+抿	-
+拂	ꝑjvt
+抹	mat
+拒	cjoq
+招	tjew
+披	ꝑjẽ ꝑjẽq
+拓	ŧak tjek
+拔	bjat bat bẽt
+拋	ꝑãw ꝑãws
+拈	nem
+抨	ꝑẽg
+抽	ŧjṽw
+押	qãp kãp
+拐	kwẽq
+拙	tyet
+拇	mvwq
+拍	ꝑãk
+抵	tejq
+拚	pjvns bjẽns
+抱	bawq
+拘	kju
+拖	ŧas
+拗	qãwq
+拆	ŧãk	坼
+抬	dvj	擡
+拎	leg
+拜	pẽjs
+挖	qwẽt qẽt	穵
+按	qans
+拼	pẽg
+拭	šjvk
+持	djṽ
+拮	kit ket
+拽	jez	曳
+指	tiq
+拱	kjogq
+拷	-
+拯	tjvgq
+括	kwat
+拾	dip
+拴	ṯyen
+挑	ŧew ŧaw dewq
+拳	cyẽn
+挈	ꝁet
+拿	nã	拏
+捎	sjew sãw
+挾	hep
+振	tin tins
+捕	bus
+捂	gus
+捆	-
+捏	net
+捉	ţõk
+挺	deg degq
+捐	yen
+挽	mjanq
+挪	na
+挫	ţwas
+挨	qẽjq qvjq
+掠	ljags ljak
+控	ꝁõg ꝁugs
+捲	cyẽn kyẽnq kyẽns
+掖	jek
+探	ŧvm
+接	ţjep
+捷	ḑjep
+捧	ꝑjogq
+掘	cyvt cyat
+措	ṯus
+捱	-
+掩	qjẽmq
+掉	dewq dews nõk
+掃	sawq saws
+掛	kwẽs
+捫	mvn
+推	ŧyi ŧwvj
+掄	lyin lwvn
+授	djvws
+掙	-
+採	ṯvjq
+掬	kjuk
+排	bẽj
+掏	daw
+掀	xjan
+捻	nep
+捩	lejs let
+捨	šjaq
+掣	ŧjez ŧjet
+掌	tjagq
+描	mjẽw mãw
+揀	kẽnq lens
+揩	ꝁẽj ꝁẽjs
+揉	njvw
+揆	cyiq
+揍	ţvws	奏
+插	ṯẽp
+揣	ṯyẽq twaq
+提	dje dej
+握	qõk
+揖	qip
+揭	ꝁjẽz kjat cjat cjẽt ꝁjẽt kjẽt
+揮	xyvj
+捶	tyeq
+援	hyan hyẽns
+揪	ţjvw	揫
+換	hwans
+摒	pjegs
+揚	jag
+搓	ṯa
+搾	ţãs	榨
+搞	-
+搪	dag
+搭	ŧap
+搽	-
+搬	-
+搏	pjus ꝑak pak
+搜	sjṽw
+搔	saw
+損	swvnq
+搶	ṯjag ṯjãgq ṯjagq
+搖	jew jews
+搗	tawq	擣
+撇	ꝑet	撆
+摘	tẽk ŧek
+摔	-
+撤	djẽt ŧjẽt
+摸	mu mak
+摟	lju lvw
+摺	lvp tjep
+摑	kwẽk
+摧	ḑwvj
+摩	ma mas
+摯	tis
+摹	mu mak	摸
+撞	dõg dõgs
+撲	ꝑuk
+撈	law
+撐	ŧãg	樘
+撰	ḑwãnq ḑyẽnq
+撥	pat
+撓	xaw nãwq
+撕	sej
+撩	lew lewq
+撒	sat ṯat	攃
+撮	ţwat ṯwat
+播	pas
+撫	ꝑjuq
+撚	nenq
+撬	-
+擅	djens
+擁	qjogq
+擋	tags
+撻	ŧat
+撼	hvmq
+據	kjos
+擄	luq
+擇	dãk
+擂	lwvjs	攂
+操	ṯaw ṯaws
+撿	ljemq
+擒	cĩm
+擔	tam tams
+擎	cjãg
+擊	kek
+擘	pẽk
+擠	ţej ţejs
+擰	-
+擦	sat ṯat	攃
+擬	gjvq
+擱	kak	閣
+擴	hwags
+擲	djẽk
+擾	njewq
+攆	-
+擺	pẽq
+擻	svwq
+攀	ꝑãn
+攏	lugq
+攘	njag njagq njags
+攔	lan
+攙	ḑẽm ṯãm
+攝	šjep nep
+攜	hwej
+攤	ŧan nanq nans
+攣	lyen
+攫	kyak
+攪	kãwq
+攬	lamq
+支	tje
+收	šjvw šjvws
+改	kvjq
+攻	kug kog
+放	pjagq pjags
+政	tjegs
+故	kus
+效	hãws
+敝	bjez
+敖	gaw
+救	kjvws
+教	kãw kãws
+敗	bãz pãz
+啟	ꝁejq	启
+敏	mĩnq
+敘	zjoq
+敞	ŧjagq
+敦	twvj twvn dwan twvns
+敢	kamq
+散	sanq sans
+敬	kjãgs
+敲	ꝁãw ꝁãws
+敵	dek
+敷	ꝑju
+數	srjuq srjus sõk
+整	tjegq
+斂	ljemq ljems
+斃	bjez
+文	mjvn
+斑	pãn
+斐	ꝑjvjq
+斗	tvwq
+料	lew lews
+斜	ja zja
+斟	tim
+斡	qwat
+斤	kjvn kjvns
+斥	ŧjas ŧjek
+斧	pjuq
+斫	tjak
+斬	ţẽmq
+斯	sje
+新	sin
+斷	twanq dwanq twans
+方	bjag pjag
+於	qjo qu
+施	šje šjes
+旁	bag
+旅	ljoq
+族	ḑuk
+旋	zyen zyens
+旌	ţjeg
+旎	njẽq
+旗	cjv
+旖	qjẽ qjẽq
+既	kjvjs
+日	nit
+旦	tans
+早	ţawq
+旨	tiq
+旬	zyin
+旭	xjok
+旱	hanq
+旺	hyags
+昔	sjek
+易	jes jek
+昌	ŧjag
+昆	kwvn
+昂	gag
+明	mjãg
+昀	-
+昏	xwvn
+春	ŧyin
+昭	tjew
+映	qagq qjãgs
+昧	mvjs
+是	djeq
+星	seg
+昨	ḑak
+時	djv
+晉	ţins
+晏	qans qãns
+晃	hwagq
+晒	sjẽs sẽs	曬
+晌	šjagq	曏
+晝	tjṽws
+晚	mjanq
+晤	gus
+晨	din žin
+晦	xwvjs
+普	ꝑuq
+晰	-
+晴	ḑjeg
+晶	ţjeg
+景	kjãgq
+暑	šjoq
+智	tjẽs
+暗	qvms
+暉	xyvj
+暇	hãs
+暈	hyvns
+暖	nwanq
+暢	ŧjãgs
+暨	cĩs kjvjs kĩt kjvt
+暮	mus
+暫	ḑams
+暴	baws buk
+曆	lek
+曉	xewq
+暹	sjem
+曙	djos
+曖	qaz qvjs
+曠	ꝁwags
+曝	baws buk
+曦	xjẽ
+曰	hyat
+曲	ꝁjok
+曳	jez
+更	kãg kãgs
+曷	hat
+書	šjo
+曹	ḑaw
+勗	xjok	勖
+曾	ţvg ḑvg
+替	ŧejs
+會	hwaz kwaz
+月	gyat
+有	hjvwq
+服	bjuk
+朋	bvg
+朔	sõk
+朕	dĩmq
+朗	lagq
+望	mjag mjags
+期	cjv
+朝	tjẽw djẽw
+朦	mug
+朧	lug
+木	muk
+朮	žyit dyĩt
+本	pvnq
+未	mjvjs
+末	mat
+札	ţẽt
+朽	xjvwq
+朴	ꝑõk
+朱	tju
+朵	twaq
+束	šjok
+李	ljvq
+杏	hãgq
+材	ḑvj
+村	ṯwvn
+杜	duq
+杖	djãgq
+杞	ꝁjvq
+杉	sẽm
+杭	hag
+枋	pjag
+枕	dĩm timq tims
+東	tug
+果	kwaq
+杳	qewq
+杷	bã bẽs bãs
+枇	bi piq bis
+枝	tje
+林	lim
+杯	pvj
+杰	cjẽt
+板	pãnq
+枉	qyagq
+松	zjog
+析	sek
+杵	ŧjoq
+枚	mvj
+柿	ḑjṽq	柹
+染	njemq njems
+柱	drjuq trjuq
+柔	njvw
+某	mvwq
+柬	kẽnq
+架	kãs
+枯	ꝁu
+柵	sãns ṯãk ṯẽk
+柩	cjvws
+柯	ka
+柄	pjãgs
+柑	kam
+枴	kwẽq
+柚	jvws drjuk
+查	ḑẽ ḑã
+枸	kvw kjuq kvwq
+柏	pãk
+柞	ţak ḑak
+柳	ljvwq
+校	hãws kãws
+核	hẽk
+案	qans
+框	ꝁyag
+桓	hwan
+根	kvn
+桂	kwejs
+桔	ket
+栩	hjuq xjuq
+梳	sjõ
+栗	lit
+桌	tõk
+桑	sag
+栽	ţvj ḑvjs
+柴	ḑẽ
+桐	dug
+桀	cjẽt
+格	kak kãk
+桃	daw
+株	trju
+桅	gwvj kyẽq
+栓	syẽn
+梁	ljag
+梯	ŧej
+梢	sãw
+梓	ţjvq
+梵	bjug bjams
+桿	kans	杆
+桶	ŧugq dugq
+梱	gwvn ꝁwvnq
+梧	gu
+梗	kãgq
+械	hẽjs
+梃	degq
+棄	ꝁis
+梭	swa
+梆	põg
+梅	mvj
+梔	tje
+條	dew
+梨	li
+梟	kew
+棺	kwan kwans
+棕	ţug	椶
+棠	dag
+棘	kjvk
+棗	ţawq
+椅	qjẽ qjẽq
+棟	tugs
+棵	hwanq ꝁwanq
+森	sĩm
+棧	ḑẽnq ḑjẽnq ḑãns
+棹	dãws
+棒	bõgq
+棲	sej
+棣	dejs
+棋	cjv	棊
+棍	hwvnq
+植	djṽs djvk
+椒	ţjew
+椎	dyĩ
+棉	mjen
+棚	bãg bẽg bvg
+榔	lag lagq
+業	gjap
+楚	ṯjõq ṯjõs
+楷	kẽj ꝁẽjq
+楠	nvm
+楔	kẽt set
+極	cjvk
+椰	ja
+概	kvjs
+楊	jag
+楨	tjẽg
+楫	ţjep
+楞	lvg
+楓	pjug
+楹	jeg
+榆	ju
+榜	bãg pagq pãgs
+榨	ţãs
+榕	-
+槁	kawq ꝁawq	槀
+榮	hyãg
+槓	-
+構	kvws
+榛	ţĩn
+榷	kõk
+榻	ŧap
+榫	syinq	笋
+榴	ljvw
+槐	hwẽj hwvj
+槍	ṯjag ṯãg
+榭	zjas
+槌	dyĩ dyẽs
+樣	zjagq	橡
+樟	tjag
+槨	kwak
+樁	tõg
+樞	ŧju
+標	pjew pjewq
+槽	ţaw ḑaw
+模	mu
+樓	lvw
+樊	bjan
+槳	ţjagq
+樂	gãws gõk lak
+樅	ţjog ṯjog
+樽	ţwvn
+樸	bu buk puk ꝑõk
+樺	hwã hwãs
+橙	dẽg tvgs
+橫	kwag hwãg hwãgs
+橘	kyit
+樹	djuq djus
+橄	kamq
+橢	ŧwaq
+橡	zjagq
+橋	cjẽw
+橇	ꝁjẽw
+樵	ḑjew
+機	kjvj
+檀	dan
+檔	tag
+檄	hek
+檢	kjẽmq
+檜	kwaz kwat
+櫛	ţĩt
+檳	pin
+檬	mug
+櫃	cyĩs
+檻	hãmq
+檸	nãgq
+櫂	dãws
+櫥	-
+櫝	duk
+櫚	ljo
+櫓	luq
+櫻	qẽg
+欄	lan
+權	cyẽn
+欖	lamq
+欠	ꝁjams
+次	ṯis
+欣	xjvn
+欲	jok
+款	ꝁwanq
+欺	ꝁjv
+欽	ꝁĩm
+歇	xjat
+歉	ꝁemq ꝁẽmq ꝁẽms
+歌	ka
+歐	qvw qvwq
+歙	xĩp šjep
+歟	jo joq jos
+歡	xwan
+止	tjvq
+正	tjeg tjegs
+此	ṯjeq
+步	bus
+武	mjuq
+歧	cje
+歪	-
+歲	syez
+歷	lek
+歸	kyvj
+歹	gat	歺
+死	siq
+歿	mvt
+殃	qjag
+殆	dvjq
+殊	dju
+殉	zyins
+殘	ḑan
+殖	djvk
+殤	šjag
+殮	ljems
+殯	pins
+殲	ţjem
+段	dwans
+殷	qjvn qẽn
+殺	sẽjs sẽt
+殼	ꝁõk	㱿
+毀	xyẽq xyẽs
+殿	dens tens
+毅	gjvjs
+毆	qvwq
+毋	mju
+母	mvwq
+每	mvjq mvjs
+毒	dok
+毓	juk
+比	bi piq bis pis bit
+毗	bi
+毛	maw maws
+毫	haw
+毯	ŧamq
+毽	-
+氏	tje ţjeg djeq
+民	min
+氐	tĩ tej
+氓	mẽg
+氖	-
+氛	bjvn ꝑjvn
+氟	-
+氣	ꝁjvjs xjvjs
+氧	-
+氨	-
+氦	-
+氤	qin
+氫	-
+氮	-
+氯	-
+氳	qyvn
+水	šyiq
+永	hyãgq
+汁	tip
+汀	ŧeg ŧegs
+氾	bjam ꝑjams
+求	cjvw
+汝	njoq
+汗	han kan hans
+汙	hju qus
+江	kõg
+池	djẽ da
+汐	zjek
+汕	sẽnq sãns
+汞	hugq
+沙	sã sãs
+沁	ṯims
+沈	dĩm šimq dĩms
+沉	dĩm
+沅	gyan
+沛	paz ꝑaz
+汪	qwag qyagq qwags
+決	xwet kwet
+沐	muk
+汰	ŧaz
+沌	dwvn dwvnq dyẽnq
+汨	kwvt mek
+沖	drjug
+沒	mvt
+汽	-
+沃	qok
+汲	kĩp
+汾	bjvn
+泣	ꝁĩp
+注	tjus
+泳	hyãgs
+沱	da daq
+泌	pĩs bit pĩt
+泥	nej nejs
+河	ha
+沽	ku kuq kus
+沾	tjẽm ŧem tems
+沼	tjewq
+波	pa
+沫	maz mat
+法	pjap
+泓	qwẽg
+沸	pjvjs
+泄	jez sjet
+油	jvw jvws
+況	xyags
+沮	ṯjo ţjo ţjõ ḑjoq ţjos
+泗	sis
+泅	zjvw
+泱	qjag qagq
+沿	yen
+治	djṽ dĩs djṽs
+泡	ꝑãw bãw
+泛	ꝑjams bjap
+泊	bak
+泉	ḑyen
+泰	ŧaz
+洋	jag zjag
+洲	tjvw
+洪	hug
+流	ljvw
+津	ţin
+洌	ljez ljet
+洱	njvq njvs
+洞	dug dugs
+洗	sejq senq
+活	kwat hwat
+洽	hẽp
+派	ꝑẽs
+洶	xjog xjogq
+洛	lak
+浪	lag lags
+涕	ŧejq ŧejs
+消	sjew
+涇	keg
+浦	ꝑuq
+浸	ṯim ţims
+海	xvjq
+浙	tjet
+涓	kwen
+浬	-
+涉	djep tep
+浮	bjvw
+浚	syins
+浴	jok
+浩	hawq kvp
+涎	zjen jens
+涼	ljag ljags
+淳	dyin
+淙	ḑog ḑõg sõgs
+液	jek
+淡	dam damq jemq dams
+淌	-
+淤	qjo qjos
+添	ŧem
+淺	ţen ṯjenq
+清	ṯjeg
+淇	cjv
+淋	lim
+涯	gjẽ gẽ
+淑	djuk
+涮	swãns
+淞	sjog
+淹	qjẽm qjams
+涸	hak
+混	hwvnq
+淵	qwen
+淅	sek
+淒	ṯej
+渚	tjoq
+涵	hvm hvmq
+淚	lyis
+淫	im
+淘	-
+淪	lyin
+深	šim šims
+淮	hwẽj
+淨	ḑjegs
+淆	hãw
+淄	ţjṽ
+港	kõgq hugs
+游	jvw
+湔	ḑen ţen ţjen ţjens
+渡	dus
+渲	syens
+湧	jogq	涌
+湊	ṯvws
+渠	cjo
+渥	qõk
+渣	ţã
+減	hẽmq kẽmq
+湛	dĩm tvm dẽmq
+湘	sjag
+渤	bvt
+湖	hu
+湮	qin qen
+渭	hyvjs
+渦	kwa qwa
+湯	šjag ŧag ŧags
+渴	ꝁat cjẽt
+湍	ŧwan tyen
+渺	mjewq
+測	ṯjṽk
+湃	ꝑẽjs
+渝	ju
+渾	hwvn hwvnq
+滋	ţjv
+溉	kjvjs kvjs
+渙	xwaz xwans
+溢	it
+溯	sus	遡
+滓	ţjṽq
+溶	jog jogq
+滂	ꝑag
+源	gyan
+溝	kvw
+滇	den ten ŧens
+滅	mjet
+溥	ꝑuq pak
+溘	ꝁaz ꝁvp
+溼	šip
+溺	njak nek
+溫	qwvn
+滑	kwvt hwvt hwẽt
+準	tyinq tyet
+溜	ljvws
+滄	ṯag
+滔	ŧaw
+溪	ꝁej
+漳	tjag
+演	jenq
+滾	-
+漓	lje
+滴	tek
+漩	zyen	㳬
+漾	jags
+漠	mak
+漬	ḑjes
+漏	lvws
+漂	ꝑjew ꝑjews
+漢	xans
+滿	manq
+滯	djẽz
+漆	ṯit
+漱	sjṽws svws
+漸	ţjem ḑjemq
+漲	tjãg tjãgs
+漣	ljen
+漕	ḑaw ḑaws
+漫	mans
+漯	ŧvp
+澈	djẽt
+漪	qjẽ
+滬	huq
+漁	gjo
+滲	sĩms
+滌	dek
+漿	ţjag
+潼	dug ŧjog
+澄	dãg djṽg
+潑	ꝑat	𣸍
+潦	lawq laws
+潔	ket
+澆	kew gews
+潭	dvm imq
+潛	ḑjem ḑjems
+潸	sãn sãnq
+潮	djẽw
+澎	bãg ꝑãg
+潺	ḑẽn ḑjẽn
+潰	hwvjs
+潤	nyins
+澗	kãns
+潘	ꝑan
+濂	lem
+澱	dens
+澡	ţawq
+濃	njõg
+澤	dãk
+濁	dõk
+澧	lejq
+澳	qaws qjuk
+激	kews kek
+澹	dam damq dams
+濘	negq nejs negs
+濱	pin
+濟	ţejq ţejs
+濠	haw
+濛	mug mugq
+濤	daw
+濫	hãmq lams
+濯	dãws dõk
+澀	sĩp
+濬	syins
+濡	nju nwan
+瀉	sjaq sjas
+瀋	ŧimq
+濾	-
+瀆	duk
+濺	ţen ţjens
+瀑	baws buk
+瀏	ljvw ljvwq
+瀛	jeg
+瀟	sew sjuk	潚
+瀨	laz
+瀚	hans
+瀝	lek
+瀕	pin	濱
+瀾	lan lans
+瀰	mje mjeq nejq
+灌	kwans
+灑	sjẽq sẽq sãq sjẽs
+灘	ŧan xanq nans
+灣	qwãn
+灤	lwan
+火	xwaq
+灰	xwvj
+灶	ţaws	竈
+灼	tjak
+災	ţvj
+灸	kjvwq kjvws
+炕	xag ꝁags
+炎	hjẽm
+炒	ṯãwq
+炊	ŧye
+炙	tjas tjek
+炫	hwens
+為	hyẽ
+炳	pjãgq
+炬	cjoq
+炯	hwegq kwegq
+炭	ŧans
+炸	ŧjẽp ḑẽp	煠
+炮	bãw ꝑãws
+烊	jag
+烘	hug xug hugs xugs
+烤	-
+烙	lak
+烈	ljet
+烏	qu
+烹	ꝑãg	亨
+焉	qjan qjẽn hjẽn
+焊	xanq
+烽	ꝑjog
+焙	-
+焚	bjvn
+焦	ţjew
+焰	jems
+無	mju
+然	njen
+煮	tjoq	煑
+煎	ţjen ţjens
+煙	qen
+煩	bjan
+煤	mvj
+煉	lens	鍊
+照	tjews
+煜	juk hĩp
+煬	jag jags
+煦	xjuq xjus
+煌	hwag
+煥	xwans
+煞	sẽt
+熔	jog	鎔
+熙	xjv
+煽	šjen šjens
+熊	hjug
+熄	sjvk
+熟	djuk
+熬	gaw
+熱	njet
+熨	qyvjs qyvt
+熾	ŧjvs
+燉	ŧwvn dwvn
+燐	lin lins
+燒	šjew šjews
+燈	tvg
+燕	qen qens
+熹	xjv
+燎	ljew ljewq ljews
+燙	ŧags	湯
+燜	-
+燃	njen
+燄	jemq
+燧	zyis
+營	yeg
+燮	sep
+燦	ṯans
+燥	sawq
+燭	tjok
+燬	xyẽq
+燴	-
+燻	xyvn
+爆	pãws põk pak
+爍	šjak
+爐	lu
+爛	lans
+爨	ṯwans
+爪	ţãwq
+爬	bã
+爭	ţẽg
+爰	hyan
+爵	ţjak
+父	pjuq bjuq
+爸	baq
+爹	t'ja daq
+爺	ja	耶
+爻	hãw
+爽	sjãgq
+爾	njeq
+牆	ḑjag
+片	ꝑens
+版	pãnq
+牌	bẽ bẽj
+牒	dep
+牖	jvwq
+牘	duk
+牙	gã
+牛	gjvw
+牟	mjvw
+牝	biq binq
+牢	law
+牡	mvwq
+牠	ŧa	他
+牧	mjuk
+物	mjvt
+牲	sãg
+牯	kuq
+牴	tejq
+特	dvk
+牽	ꝁen ꝁens
+犁	lej
+犄	qjẽ
+犀	sej
+犒	ꝁaws
+犖	lõk
+犛	ljv lvj mãw
+犢	duk
+犧	xjẽ
+犬	ꝁwenq
+犯	bjamq
+狄	dek
+狂	cyag cyags
+狀	ḑjãgs
+狎	hãp
+狙	ṯjo
+狗	kvwq
+狐	hu
+狩	šjvws
+狠	hvnq	很
+狡	kãwq
+狼	lag
+狹	hẽp
+狽	paz
+狸	ljv
+狷	kwens kyens
+猜	ṯvj
+猛	mãgq
+猖	ŧjag
+猓	kwaq
+猙	ţẽg ḑjegq
+猶	jvw kjvws jvws
+猥	qwvjq
+猴	hvw
+猩	sãg seg
+猷	jvw
+獅	sĩ
+猿	hyan
+猾	hwẽt
+獄	gjok
+獐	tjag
+獎	ţjagq
+獗	-
+獨	duk
+獰	nãg
+獲	hwẽk
+獷	kyagq kwãgq
+獵	ljep
+獸	šjvws
+獺	ŧat ŧãt
+獻	sa xjans
+玀	-
+玄	hwen
+率	syĩs syĩt
+王	hyag hyags
+玉	gjok
+玖	kjvwq
+玩	gwans
+玨	kuk kõk	瑴
+玟	mvj
+玫	mvj	玟
+玷	temq
+珊	san
+玻	ꝑa
+玲	leg
+珍	tĩn
+珀	ꝑãk
+玳	dvjs dok	瑇
+班	pãn
+琉	ljvw	瑠
+珮	bvjs
+珠	tju
+琅	lag
+琊	ja	瑘
+球	cjvw
+理	ljvq
+現	hens
+琍	lje	璃
+琺	-
+琪	cjv
+琳	lim
+琢	tõk
+琥	xuq
+琵	bi
+琶	bã
+琴	cĩm
+瑯	lag
+瑚	hu
+瑕	hã
+瑟	sĩt
+瑞	dyes
+瑁	mvjs maws mok
+琿	hwvn
+瑙	nawq	碯
+瑛	qjãg
+瑜	ju
+瑤	jew
+瑣	swaq
+瑪	mãq	碼
+瑰	hwvj kwvj
+瑩	hyãg qwegs
+璋	tjag
+璃	lje
+璜	hwag
+璣	kjvj
+璩	cjo
+環	hwãn
+璦	qvjs
+璧	pjek
+璽	sjeq
+瓊	cyeg
+瓏	lug
+瓜	kwã
+瓠	hu hus
+瓢	bjew
+瓣	bẽns
+瓦	gwãq gwãs
+瓶	beg
+瓷	ḑi
+甄	tin kjen
+甌	qvw
+甕	qugs
+甘	kam
+甚	dimq dims
+甜	dem
+生	sãg sãgs
+產	sẽnq
+甥	sãg
+甦	su	穌
+用	jogs
+甩	-
+甬	jogq
+甫	pjuq
+甭	-
+田	den
+由	jvw
+甲	kãp
+申	šin
+男	nvm
+甸	dens
+甽	kwenq	𤰝
+畏	qyvjs
+界	kẽjs
+畔	bans
+畝	mvwq
+畜	ŧjṽws xjuk
+畚	pvnq
+留	ljvw ljvws
+略	ljak
+畦	hwej
+畢	pit
+異	jvs
+畫	hwẽs hwẽk
+番	bjan ꝑjan ꝑan pa pas
+當	tag tags
+畸	kjẽ
+疇	djṽw
+疆	kjag
+疊	dep
+疋	sjõ sjõq gãq
+疏	sjõ sjõs
+疑	gjv
+疝	sẽn sãns
+疙	gjvt
+疚	kjvws
+疫	yek
+疤	pã	㿬
+疥	kẽjs
+疾	ḑit
+病	bjãgs
+症	tjvgs	證
+疲	bjẽ
+疳	-
+疽	ṯjo
+疼	dog
+疹	tinq
+痊	ṯyen
+痔	djṽq
+痕	hvn
+疵	ḑje
+痢	lis
+痛	ŧugs
+痣	tjvs
+痙	cjegq
+痘	dvws	豆
+痞	pĩq bĩq pjvwq
+瘀	qjos
+痰	dam
+瘁	ḑyis
+痲	mã
+痱	bjvj bvjq bjvjs
+痺	pis	痹
+痿	qyẽ nye
+痴	ŧjṽ
+瘧	gjak
+瘍	jag
+瘋	pjug	風
+瘉	ju juq
+瘓	ŧwanq
+瘠	ḑjek
+瘩	tvp	㾑
+瘟	-
+瘤	ljvw ljvws
+瘦	sjṽws
+瘡	ṯjãg
+瘴	tjags
+瘸	cya
+癆	laws
+療	ljews
+癌	-
+癖	ꝑjek ꝑek
+癘	ljez
+癒	juq	瘉
+癢	jagq
+癥	tjṽg
+癩	laz lat
+癮	qjvnq	𤻘
+癬	sjenq
+癱	-
+癲	ten
+癸	kyiq
+登	tvg
+發	pjat
+白	bãk
+百	pãk
+皂	ḑawq	皁
+的	tek
+皆	kẽj
+皇	hwag
+皈	kyvj	歸
+皎	kewq
+皖	hwãnq
+皓	hawq	晧
+皚	gvj
+皮	bjẽ
+皰	ꝑãws bãws
+皴	ṯyin
+皺	ţjṽws
+皿	mjãgq
+盂	hju
+盈	jeg
+盆	bvn
+盃	pvj
+益	qjek
+盍	hap
+盎	qagq qags
+盔	ꝁwvj
+盒	hvp
+盛	djeg djegs
+盜	daws
+盞	ţẽnq
+盟	mjãg mãgs
+盡	ḑinq ţinq
+監	kãm kãms
+盤	ban
+盧	lu
+盥	kwanq kwans
+盪	ŧag dagq ŧags
+目	mjuk
+盯	dãg tãgq
+盲	mãg
+直	djṽk
+省	sãgq sjegq
+盹	tyins
+相	sjag sjags
+眉	mĩ
+看	ꝁan ꝁans
+盾	žyinq dwvnq
+盼	ꝑẽns
+眩	hwen hwens
+真	tin
+眠	men
+眨	ţẽp
+眷	kyẽns
+眾	tjug tjugs
+眼	gẽnq
+眶	ꝁyag
+眸	mjvw
+眺	ŧews
+睏	ꝁwvns	困
+睛	ţjeg ṯjegq
+睫	ţjep
+睦	mjuk
+睞	lvjs
+督	tok
+睹	tuq
+睪	jek njẽp
+睬	ṯvjq	採
+睜	ḑjegq
+睥	ꝑejs
+睨	gejs
+瞄	-
+睽	ꝁwej
+睿	yez
+睡	dyes
+瞎	xãt
+瞇	mejq	眯
+瞌	-
+瞑	men meg mens
+瞠	ŧãg
+瞞	man
+瞟	ꝑjew ꝑjewq
+瞥	ꝑet ꝑjet
+瞳	dug
+瞪	dẽg djṽg djṽgs
+瞰	ꝁams
+瞬	šyins
+瞧	-
+瞭	lew lewq
+瞽	kuq
+瞿	cju kjus
+瞻	tjem
+矇	mug
+矓	lug	朧
+矗	ṯrjuk ŧrjuk
+矚	tjok
+矛	mjvw
+矜	kjvg
+矢	šiq
+矣	hjvq
+知	tjẽ
+矩	kjuq
+短	twanq
+矮	qẽq
+矯	kjẽwq
+石	djek
+矽	-
+砂	sã
+研	gen gens
+砌	ṯejs
+砍	-
+砰	ꝑẽg
+砧	tĩm
+砸	-
+砝	kap kjap
+破	ꝑas
+砷	-
+砥	ti tjeq tiq
+砭	pjẽm pjẽms
+硫	ljvw
+硃	tju
+硝	sjew
+硬	gẽgs
+硯	gens
+碎	swvjs
+碰	-
+碗	qwanq	椀
+碘	-
+碌	luk ljok
+碉	tew	雕
+硼	-
+碑	pjẽ
+磁	ḑjv	礠
+碟	-
+碧	pjãk
+碳	-
+碩	djek
+磋	ṯa ṯas
+磅	ꝑag ꝑãg
+確	ꝁõk
+磊	lwvjq
+碾	njẽns
+磕	ꝁaz ꝁat ꝁap
+碼	mãq
+磐	ban
+磨	ma mas
+磚	tyen	甎
+磬	ꝁegs
+磷	lin lins
+磺	kwãgq	礦
+磴	tvgs
+磯	kjvj
+礁	ţjew	焦
+礎	ṯjõq
+礙	gvjs
+礦	kwãgq
+礪	ljez
+礬	bjan
+礫	lek
+示	cje žis
+社	djaq
+祀	zjvq
+祁	ci tiq
+祆	xen
+祉	ŧjṽq
+祈	cjvj
+祇	cje
+祕	pĩs
+祐	hjvws
+祠	zjv
+祟	syis
+祖	ţuq
+神	žin
+祝	tjvws tjuk
+祗	ti
+祚	ḑus
+祥	zjag
+票	ꝑjew	𤐫
+祭	ţjez ţẽjs
+祺	cjv
+祿	luk
+禁	kĩm kĩms
+禎	tjẽg
+福	pjuk
+禍	hwaq
+禦	gjoq
+禧	xjv
+禪	djen djens
+禮	lejq
+禱	tawq taws
+禹	hjuq
+萬	mjans
+禽	cĩm
+禾	hwa
+私	si
+秀	sjvws
+禿	ŧuk
+秉	pjãgq
+科	ꝁwa ꝁwas
+秒	mjewq
+秋	ṯjvw
+秤	ŧjvgs
+秣	mat
+秧	qjag qjagq
+租	ţu
+秦	ḑin
+秩	dĩt
+移	je
+稍	sãws
+稈	kanq
+程	djẽg
+稅	šyez
+稀	xjvj
+稜	lvg
+稚	dĩs
+稠	djṽw
+稔	nimq
+稟	pĩmq
+種	tjogq tjogs
+稱	ŧjvg ŧjvgs
+稿	kawq ꝁaws	稾
+稼	kãs
+穀	kuk
+稽	kej ꝁejq
+稷	ţjvk
+稻	dawq
+積	ţjes ţjek
+穎	yegq
+穆	mjuk
+穌	su
+穗	zyis
+穡	sjṽk
+穢	qyaz
+穫	hwak
+穩	qwvnq
+穴	hwet
+究	kjvws
+空	ꝁug ꝁugs
+穹	ꝁjug
+穿	ŧyen ŧyens
+突	ŧwvt dwvt
+窄	ţãk
+窈	qewq
+窒	tĩt tet
+窕	dewq
+窘	cyĩnq
+窗	ṯõg	牕
+窖	kãws
+窟	ꝁwvt
+窠	ꝁwa
+窪	qwã
+窩	qwa	𡑟
+窯	jew
+窮	cjug
+窺	ꝁye
+竄	ṯwans
+竅	ꝁews
+竇	dvws
+竊	ṯet
+立	lip
+站	tẽms
+童	dug
+竣	ṯyin
+竭	cjat cjẽt
+端	twan
+競	cjãgs
+竹	trjuk
+竺	tuk trjuk tok
+竿	kan
+竽	hju
+笆	pã bãq
+笑	sjews
+笠	lip
+笨	pvnq bvnq
+笛	dek
+第	dejs
+符	bju
+笙	sãg
+笞	ŧjṽ
+等	tvjq tvgq
+策	ṯẽk
+筆	pĩt
+筐	ꝁyag
+筒	dug dugs
+答	tvp
+筍	syinq
+筋	kjvn
+筏	bjat pat
+筷	-
+節	ţet
+筠	hyĩn
+管	kwanq
+箕	kjv
+箋	ţen
+筵	jen
+算	swanq
+箝	cjẽm
+箔	bak
+箏	ţẽg
+箭	ţjens
+箱	sjag
+範	bjamq
+箴	tim
+篆	dyẽnq
+篇	ꝑjen
+篁	hwag
+篙	kaw
+簑	-
+築	trjuk
+篤	tok
+篛	njak	箬
+篡	ṯwãns
+篩	sĩ
+簇	ṯuk
+簍	lvw ljuq lvwq
+篾	met
+篷	bug
+簫	sew
+簧	hwag
+簪	ţĩm ţvm
+簞	tan
+簣	cyĩs ꝁwẽjs
+簡	kẽnq
+簾	ljem
+簿	buq bak
+簸	paq pas
+簽	ṯjem	籤
+簷	jem
+籌	djṽw
+籃	lam
+籍	ḑjek
+籐	dvg	藤
+籠	lug ljog lugq
+籟	laz
+籤	ṯjem
+籬	lje
+籮	la
+籲	jus
+米	mejq
+粉	pjvnq
+粒	lip
+粗	ḑuq
+粟	sjok
+粥	juk tjuk
+粱	ljag
+粳	kãg
+粵	hyat
+粹	syis
+粽	ţugs
+精	ţjeg ţjegs
+糊	hu
+糕	kaw	餻
+糖	dag
+糠	ꝁag
+糜	mjẽ
+糞	pjvns
+糢	-
+糟	ţaw
+糙	ṯaws
+糧	ljag
+糯	nwanq nwans nwas	稬
+糸	mek
+系	hejs
+糾	kiwq
+紂	djṽwq
+紅	hug
+紀	kjvq
+紉	nĩn
+紇	hvt het
+約	qjews qjak
+紡	ꝑjagq
+紗	sã
+紋	mjvn
+紊	mjvns
+素	sus
+索	sak sãk sẽk
+純	dyin tyinq
+紐	njṽwq
+紕	bje ꝑi
+級	kĩp
+紜	hyvn
+納	nvp
+紙	tjeq
+紛	ꝑjvn
+絆	pans
+絃	hen xwens
+統	ŧogs
+紮	ţẽt
+紹	djewq
+紼	pjvt
+絀	tyĩt
+細	sejs
+紳	šin
+組	ţuq
+累	lyeq lyes
+終	tjug
+絞	kãwq
+結	ket
+絨	njug
+絕	ḑyet
+紫	ţjeq
+絮	sjos njõs ŧjõs nãs
+絲	sjv
+絡	lak
+給	kĩp
+絢	xwens
+經	keg kegs
+絹	kyens
+綑	ꝁwvnq	裍
+綁	-
+綏	syi
+綻	dẽns
+綰	qwãnq qwãns
+綜	ţogs
+綽	ŧjak
+綾	ljvg
+綠	ljok
+緊	kinq
+綴	tyẽz tyẽt
+網	mjagq
+綱	kag
+綺	ꝁjẽq
+綢	ŧaw djṽw
+綿	mjen
+綵	ṯvjq
+綸	lyin kwẽn
+維	yi
+緒	zjoq
+緇	ţjṽ
+締	dej dejs
+練	lens
+緯	hyvjs
+緻	dĩs
+緘	kẽm
+緬	mjenq
+緝	ṯip
+編	pen pjen penq
+緣	yen yens
+線	sjens
+緞	dwanq
+緩	hwanq
+綞	twaq
+縊	qjes qejs
+縑	kem
+縈	qyeg
+縛	bjas bjak
+縣	hwen hwens
+縮	srjuk
+績	ţek
+繆	mjvw mĩw mĩws mjuk
+縷	ljuq
+縲	lyi	纝
+繃	pẽg
+縫	bjog bjogs
+總	ţugq
+縱	ţjog ţjogs
+繅	saw ţawq
+繁	bjan ban ba
+織	tjvs tjvk
+繕	djens
+繞	njewq njews
+繚	lew lewq ljewq
+繡	sjvws
+繫	kejs hejs
+繭	kenq
+繹	jek
+繩	žjvg
+繪	hwaz
+辮	benq
+繽	ꝑin
+繼	kejs
+纂	ţwanq
+纏	djẽn djẽns
+續	zjok
+纓	qjeg
+纖	sjem
+纜	lams
+缶	pjvwq
+缸	hõg
+缺	ꝁwet ꝁyet
+缽	pat	盋
+罄	ꝁegs
+罈	dvm	壜
+罐	kwans
+罕	xanq xans	䍐
+罔	mjagq
+罟	kuq
+置	tjṽs
+罩	tãws
+罪	ḑwvjq
+署	djos
+罰	bjat
+罵	mãq mãs
+罷	bjẽ bjẽq bẽq
+罹	lje
+羅	la
+羈	kjẽ
+羊	jag
+羌	ꝁjag
+羋	mjeq
+美	mĩq
+羔	kaw
+羞	sjvw
+羚	leg
+善	djenq
+義	gjẽs
+羨	i zjens jens
+群	cyvn	羣
+羯	kjat
+羲	xjẽ
+羶	šjen
+羹	kãg
+羸	lye
+羽	hjuq hjus
+羿	gejs
+翅	šjes
+翁	qug
+翌	jvk
+翎	leg
+習	zip
+翔	zjag
+翕	xĩp
+翠	ṯyis
+翡	bjvjs
+翟	dãk dek
+翩	ꝑjen
+翰	han hans
+翱	gaw
+翳	qej qejs
+翼	jvk
+翹	cjew cjews
+翻	ꝑjan
+耀	jews
+老	lawq
+考	ꝁawq
+者	tjaq
+耆	ci
+而	njv
+耐	nvjs
+耍	-
+耒	lyiq lwvjs
+耘	hyvn
+耕	kẽg
+耙	pãs	欛
+耗	xwvjs xaws	秏
+耜	zjvq
+耳	njvq
+耶	ja
+耽	tvm tvmq
+耿	kẽgq
+聊	lew
+聆	leg
+聖	šjegs
+聘	ꝑjegs
+聞	mjvn mjvns
+聚	ḑjuq ḑjus
+聱	gãw gaw giw
+聲	šjeg
+聰	ṯug
+聯	ljen	聮
+聳	sjogq
+職	tjvk
+聶	njẽp
+聾	lug
+聽	ŧeg ŧegs
+聿	yit
+肆	sis
+肄	is
+肅	sjuk
+肇	djẽwq	肁
+肉	njuk
+肋	lvk
+肌	kĩ
+肖	sjews
+肓	xwag
+肝	kan
+肘	tjṽwq
+肛	kõg xõg
+肚	duq tuq
+育	juk
+肺	ꝑjaz
+肥	bjvj
+肢	tje
+肱	kwvg
+股	kuq
+肫	tyin
+肩	ken
+肴	hãw
+肪	bjag pjag
+肯	ꝁvgq
+胖	ꝑans
+胥	sjo sjoq
+胚	ꝑvj ꝑjvw	肧
+胃	hyvjs
+胄	djṽws
+背	bvjs pvjs
+胡	hu
+胛	kãp
+胎	ŧvj
+胞	pãw ꝑãw
+胤	ins
+胱	kwag
+脂	ti
+胰	i
+脅	xjams xjap
+胭	qen
+胴	dugs
+脆	ṯyez
+胸	xjog	匈
+胳	kak
+脈	mẽk	脉
+能	nvj nvg nvgq nvjs
+脊	ţjek
+脯	pjuq
+脖	bvt
+脣	žyin
+脫	dwat ŧwat
+脩	sjvw
+腕	qwans
+腔	ꝁõg
+腋	jek
+腑	pjuq
+腎	dinq
+脹	tjãgs
+腆	ŧenq
+脾	bje
+腐	bjuq
+腱	kjan cjans
+腰	qjew
+腸	djãg
+腥	seg segs
+腮	svj	顋
+腳	kjak
+腫	tjogq
+腹	pjuk
+腺	-
+腦	nawq naws
+膀	bag
+膏	kaw kaws
+膈	kẽk
+膊	ꝑak
+腿	ŧwvjq
+膛	-
+膜	mu mak
+膝	sit
+膠	kãw kãws
+膚	pju
+膳	djens
+膩	nĩs
+膨	bãg bãgs
+臆	qjvk
+臃	qjog	癰
+膺	qjvg
+臂	pjes
+臀	dwvn
+膿	nog
+膽	tamq
+臉	ṯjem lẽmq
+膾	kwaz
+臍	ḑej
+臏	binq
+臘	lap
+臚	ljo
+臟	ḑags	藏
+臣	din
+臥	gwas
+臧	ţag
+臨	lim lims
+自	ḑis
+臭	ŧjvws
+臬	get
+至	tis
+致	tĩs
+臺	dvj
+臻	ţĩn
+臼	cjvwq
+臾	ju cyĩs
+舀	ju jvw jewq
+舂	šjog
+舅	cjvwq
+與	jo joq jos
+興	xjvg xjvgs
+舉	kjoq
+舊	cjvws
+舌	hwãt žjet
+舍	šjaq šjas
+舐	žjeq
+舒	šjo
+舔	-
+舛	ŧyenq
+舜	šyins
+舞	mjuq
+舟	tjvw
+舢	-
+航	hag
+舫	pjags pags
+舨	-
+般	ban pan pãn
+舵	daq
+舷	hen
+舶	bãk
+船	žyen
+艇	degq
+艘	sew saw
+艙	ṯag	倉
+艦	hãmq
+艮	kvns
+良	ljag
+艱	kẽn
+色	sjṽk
+艾	gaz gjaz
+芒	mjag mag
+芋	hju hjus
+芍	hewq djak ṯjak tjãk tek
+芳	ꝑjag
+芝	tjv
+芙	bju
+芭	pã
+芽	gã
+芟	sãm
+芹	cjvn
+花	xwã
+芬	ꝑjvn
+芥	kẽjs
+芻	ṯrju
+苧	djõq
+范	bjamq
+茅	mãw
+苣	cjoq
+苛	ha
+苦	ꝁuq ꝁus
+茄	cja kã
+若	nja njaq njak
+茂	mvws
+茉	-
+苒	njemq
+苗	mjẽw
+英	qjãg
+茁	tyĩt ţwẽt ţyẽt
+苜	mjuk
+苔	dvj
+苑	qyanq
+苞	pãw
+苓	leg
+苟	kvwq
+茫	mag
+荒	xwag xwags
+荔	ljes lejs
+荊	kjãg
+茸	njog
+荐	ḑens
+草	ṯawq
+茵	qin
+茴	hwvj
+荏	nimq
+茲	ḑjv ţjv	兹
+茹	njo njoq njos
+茶	dã
+茗	megq
+荀	syin
+茱	dju
+莎	swa
+莞	hwan kwan hwãnq
+莘	sĩn
+荸	-
+莢	kep
+莖	hẽg qẽg
+莽	muq magq mvwq
+莫	mak
+莒	kjoq
+莊	ţjãg
+莓	mvj mvjs mjvws
+莉	dĩ djṽ lej
+莠	jvwq
+荷	ha haq
+荻	dek
+荼	du žja dã
+菩	bu bvjq bjvwq bvk
+萃	ḑyis
+菸	qjos
+萍	beg
+菠	-
+菅	kãn
+萋	ṯej
+菁	ţjeg
+華	hwã xwã hwãs
+菱	ljvg
+菴	qvm qjẽm
+著	djõ tjõq tjõs tjãk djãk
+萊	lvj lvjs
+菰	ku
+萌	mẽg
+菌	cyĩnq cyanq
+菽	šjuk
+菲	ꝑjvj ꝑjvjq bjvjs
+菊	kjuk
+萸	ju
+萎	qyẽ qyẽs
+萄	daw
+菜	ṯvjs
+蒂	tejs	蔕
+葷	xyvn
+落	lak
+萱	xyan
+葵	cyi
+葦	hyvjq
+葫	hu xu
+葉	jep šjep
+葬	ţags
+葛	kat
+萼	gak
+萵	-
+葡	-
+董	tugq
+葩	ꝑã
+蓉	jog
+蒿	xaw
+蓆	zjek
+蓄	xjuk ŧrjuk
+蒙	mug
+蒞	lis lejs	涖
+蒲	bu
+蒜	swans
+蓋	kaz hap kap
+蒸	tjvg
+蓀	swvn
+蓓	bvjq
+蒐	sjṽw
+蒼	ṯag ṯagq
+蔗	tjas
+蔽	pjez
+蔚	qyvjs qyvt
+蓮	len ljenq
+蔬	sjõ
+蔭	qĩms
+蔓	man mjans
+蔑	met
+蔣	ţjag ţjagq
+蔡	ṯaz
+蔔	bvk
+蓬	bug
+蔥	ṯug
+蓿	sjuk
+蕊	nyeq nyiq
+蕙	hwejs
+蕈	ḑimq
+蕨	kyat
+蕩	dagq ŧags
+蕃	bjan pjan
+蕉	ţjew
+蕭	sew
+蕪	mju
+薪	sin
+薄	bak
+蕾	lwvjq
+薜	bejs pẽk
+薑	kjag
+薔	ḑjag sjṽk
+薯	djos
+薛	sjet
+薇	mĩ mjvj
+藏	ḑag ḑags
+薩	sat
+藍	lam
+藐	mjewq mõk
+藉	ḑjas ḑjek
+薰	xyvn xyvns
+藩	bjan pjan
+藝	gjez
+藪	svwq
+藕	gvwq
+藤	dvg
+藥	jak
+藻	ţawq
+藹	qaz
+蘑	-
+藺	lins
+蘆	ljo lu
+蘋	bin
+蘇	su
+蘊	qyvn qyvnq
+蘗	-
+蘭	lan
+蘚	sjenq
+蘸	ţẽms
+蘿	la
+虎	xuq
+虐	gjak
+虔	cjẽn
+處	ŧjoq ŧjos
+彪	pĩw
+虛	xjo ꝁjo
+虜	luq
+虞	gju
+號	haw haws
+虧	ꝁyẽ
+虫	xyvjq
+虱	sĩt	蝨
+虹	hug kugs kõgs
+蚊	mjvn
+蚪	tvwq
+蚓	inq
+蚤	ţawq
+蚩	ŧjv
+蚌	bõgq
+蚣	kug tjog
+蛇	je ŧa žja
+蛀	tjus
+蚶	xam
+蛄	ku
+蚵	ha ꝁas
+蛆	ṯjo ţjo
+蛋	danq	蜑
+蚱	ţãk
+蚯	ꝁjvw
+蛟	kãw
+蛙	qwẽ qwã
+蛭	tit tĩt tet
+蛔	hwvj	蛕
+蛛	trju
+蛤	kvp
+蛹	jogq
+蜓	deg denq degq
+蜈	gu
+蜇	tjẽt
+蜀	djok
+蛾	ga gjẽq
+蛻	šyez ŧwaz ŧwas yet
+蜂	bug ꝑjog
+蜃	dinq dins
+蜿	qyan qwan qyanq
+蜜	mit
+蜻	ţjeg ṯeg
+蜢	mãgq
+蜥	sek
+蜴	jek
+蜘	tjẽ
+蝕	žjvk
+螂	ljag lag	蜋
+蝴	-
+蝶	ŧep dep
+蝠	pjuk
+蝦	hã
+蝸	kwẽ kwã
+蝨	sĩt
+蝙	pen
+蝗	hwag hwãg hwãgs
+蝌	ꝁwa
+螃	bag pagq pags
+螟	meg
+螞	-
+螢	hweg
+融	jug
+蟀	syĩt
+蟑	-
+螳	dag
+蟒	magq
+蟆	mã
+螫	šjek
+螻	lvw
+螺	lwa
+蟈	kwẽk
+蟋	sit sĩt
+蟯	njew qjew
+蟬	djen
+蟲	drjug drjugs
+蟻	gjẽq
+蠅	jvg
+蠍	xjat
+蟹	hẽq
+蠔	-
+蠕	nju	臑
+蠣	ljez
+蠢	ŧyinq
+蠡	lje lwa lejq
+蠟	lap
+蠱	kuq
+蠶	ḑvm
+蠹	tus
+蠻	mãn
+血	xwet
+行	hag hãg hags hãgs
+衍	jenq jens
+術	žyit
+街	kẽ kẽj
+衙	gjo gã gjoq
+衛	hyẽz
+衝	ŧjog
+衡	hãg
+衢	cju
+衣	qjvj qjvjs
+初	ṯjõ
+表	pjẽwq
+衫	sãm
+衰	ṯyẽ syĩ
+衷	trjug trjugs
+袁	hyan
+袂	mjez
+袞	kwvnq
+袈	kã
+被	bjẽq bjẽs
+袒	danq dẽns
+袖	zjvws
+袍	baw baws
+袋	dvjs
+裁	ḑvj ḑvjs
+裂	ljet
+袱	-
+裟	sã
+裔	jez
+裙	cyvn	帬
+補	puq
+裘	cjvw
+裝	ţjãg ţjãgs
+裡	ljvq	裏
+裊	newq	褭
+裕	jus
+裳	djag
+褂	-
+裴	bjvj bvj
+裹	kwaq kwas
+裸	lwaq
+製	tjez
+裨	pje bje
+褚	tjõq ŧjõq
+褐	hat
+複	bjvws pjuk
+褒	paw
+褓	pawq
+褪	ŧwvjs	退
+褲	ꝁus	絝
+褥	nok njok
+褫	djẽ djẽq ŧjẽq ŧjṽq
+褻	sjet
+褶	dip zip dep
+襄	sjag
+褸	lvw ljuq
+襠	tag
+襟	kĩm
+襖	qawq
+襤	lam
+襪	mjat
+襲	zip
+襯	ṯĩns
+西	sej
+要	qjew qjews
+覃	dvm
+覆	ꝑjvws bjvws ꝑjuk ꝑvk
+見	kens hens
+覓	mek
+規	kye
+視	diq dis
+親	ṯin ṯins
+覦	ju jus
+覬	kĩs
+覲	cĩns
+覺	kãws kõk
+覽	lamq
+觀	kwan kwans
+角	luk kõk
+解	hẽq kẽq kẽs hẽs
+觴	šjag
+觸	ŧjok
+言	gjan
+計	kejs
+訂	ŧeg degq tegs
+訃	ꝑjus
+記	kjvs
+訐	kjẽz kjat kjẽt
+討	ŧawq
+訌	hug
+訕	sãn sãns
+訊	sins
+託	ŧak
+訓	xyvns
+訖	kjvt
+訪	ꝑjags
+訝	gãs
+訣	kwet
+訥	nwvt
+許	xjoq
+設	šjet
+訟	zjog zjogs
+訛	gwa
+註	tjus trjus
+詠	hyãgs
+評	bjãg bjãgs
+詞	zjv
+証	tjegs
+詁	kuq
+詔	tjews
+詛	ţjõs
+詐	ţãs
+詆	dej tejq ŧek
+訴	sus
+診	tinq dĩns
+詫	ŧãs
+該	kvj
+詳	jag zjag
+試	šjvs
+詩	šjv
+詰	ꝁit
+誇	ꝁwã
+詼	ꝁwvj
+詣	gejs
+誠	djeg
+話	hwãz
+誅	trju
+詭	kyẽq
+詢	syin
+詮	ṯyen
+詬	kvwq ꝁvws xvws
+詹	tjem
+誦	zjogs
+誌	tjvs
+語	gjoq gjos
+誣	mju
+認	nins njvgs
+誡	kẽjs
+誓	djez
+誤	gus
+說	šyez yet šyet
+誥	kaws
+誨	xwvjs
+誘	jvwq
+誑	kyags
+誼	gjẽs
+諒	ljags
+談	dam
+諄	tyin tyins
+誕	danq
+請	ḑjeg ṯjegq ḑjegs
+諸	tjo tja
+課	ꝁwa ꝁwas
+諉	nyẽs
+諂	ŧjẽmq
+調	dew tjṽw dews
+誰	dyi
+論	lyin lwvn lwvns
+諍	ţẽgs
+諦	tejs
+諺	gjẽns
+諫	kãns
+諱	xyvjs
+謀	mjvw
+諜	dep
+諧	hẽj
+諮	ţi
+諾	nak
+謁	qjat
+謂	hyvjs
+諷	pjugs
+諭	jus
+謎	mejs
+謗	pags
+謙	ꝁem
+講	kõgq
+謊	-
+謠	jew
+謝	zjas
+謄	dvg
+謨	mu
+謹	kjvnq
+謬	mĩws
+譁	xwã
+譜	puq
+識	tjvs šjvk
+證	tjvgs
+譚	dvm dvmq
+譎	kwet
+譏	kjvj
+議	gjẽs
+譬	ꝑjes
+警	kjãgq
+譯	jek
+譴	ꝁjens
+護	hus
+譽	jo jos
+讀	duk
+變	pjẽns
+讓	njags
+讒	ḑẽm ḑãms
+讖	ṯĩms
+讚	ţans
+谷	kuk luk jok
+豁	xwat
+谿	ꝁej
+豆	dvws
+豈	ꝁjvjq
+豉	djes
+豌	qwan
+豎	djuq
+豐	ꝑjug
+豔	jems
+豕	šjeq
+豚	dwvn
+象	zjagq
+豢	hwãns
+豪	haw
+豬	tjõ
+豫	jos
+豺	ḑẽj
+豹	pãws
+貂	tew
+貊	mãk
+貉	hak mãk
+貍	ljv
+貌	mãws
+貓	mjẽw mãw
+貝	paz
+貞	tjẽg
+負	bjvwq
+財	ḑvj
+貢	kugs
+販	pjans
+責	ţẽk
+貫	kwan kwans
+貨	xwas
+貪	ŧvm
+貧	bĩn
+貯	tjõq
+貼	ŧep
+貳	nis
+貽	jv
+賁	bjvj bjvn pvn pjẽs
+費	pĩs ꝑjvjs bjvjs
+賀	has
+貴	kyvjs
+買	mẽq
+貶	pjẽmq
+貿	mvws
+貸	ŧvjs
+賊	ḑvk
+資	ţi
+賈	kuq kãq kãs
+賄	xwvjq
+貲	ţje
+賃	nĩms
+賂	lus
+賅	kvj
+賓	pin
+賑	tinq tins
+賒	šja
+賠	bvj	陪
+賞	šjagq
+賦	pjus
+賤	ḑjens
+賬	tjãgs	帳
+賭	tuq
+賢	hen
+賣	mẽs
+賜	sjes
+質	tĩs tit
+賴	laz
+賺	dẽms	𧸖
+賽	svjs
+購	kvws
+贅	tyez
+贈	ḑvgs
+贊	ţans
+贏	jeg
+贍	djems
+贓	ţag
+贖	žjok
+贗	gãns
+贛	kvmq kugs kvms
+赤	ŧjek
+赧	nãnq
+赦	šjas
+赫	xãk
+赭	tjaq
+走	ţvwq ţvws
+赴	ꝑjus
+赳	kiwq
+起	ꝁjvq
+越	hyat hwat
+超	ŧjẽw
+趁	dĩn njẽnq ŧĩns
+趙	djẽwq
+趕	cyat	赶
+趟	tãg tãgs
+趣	ṯvwq ṯjus
+趨	ṯju
+足	ţjus ţjok
+趴	-
+趾	tjvq
+跎	da
+距	cjoq
+跋	bat
+跚	san
+跑	bãw bõk
+跌	det
+跛	paq pjẽs
+跆	dvj
+跡	ţjek
+跟	kvn
+跨	ꝁwã ꝁwãq ꝁus ꝁwãs
+路	lus
+跳	dew
+跺	-
+跪	ꝁyẽq cyẽq
+跼	cjok
+踫	bãm	𨂝
+踐	ḑjenq
+踝	hwãq
+踢	ŧek
+踏	ŧvp
+踩	-
+踟	djẽ
+蹄	dej
+踱	dak
+踴	jogq	踊
+蹂	njvw njvwq njvws
+踹	dyenq twans
+踵	tjogq
+蹉	ṯa
+蹋	dap
+蹈	daws
+蹊	hej
+蹙	ţjuk
+蹣	ban man
+蹦	-
+蹤	ţjog
+蹼	puk
+蹲	ḑwvn
+躇	djõ
+蹶	kyẽz kyat cyat kyẽt
+蹬	dvgs
+蹺	ꝁjew
+躉	-
+躁	ţaws
+躅	djõk
+躂	ŧat
+躊	djṽw
+躍	jak
+躑	djẽk
+躡	njẽp
+躪	-
+身	šin
+躬	kjug
+躲	-
+躺	ŧagq ŧags	儻
+軀	ꝁju
+車	kjo ŧja
+軋	qẽt
+軍	kyvn
+軌	kyĩq
+軒	xjan
+軔	nins
+軛	qẽk	軶
+軟	nyenq
+軻	ꝁa ꝁaq ꝁas
+軸	drjuk
+軼	it det
+較	kãws kõk
+載	ţvjq ţvjs ḑvjs
+軾	šjvk
+輊	tĩs
+輔	bjuq
+輒	tjẽp
+輕	ꝁjeg ꝁjegs
+輓	mjanq mjans
+輝	xyvj
+輛	ljags	兩
+輟	tyẽz tyẽt
+輩	pvjs
+輦	ljenq
+輪	lyin
+輜	ṯjṽ ţjṽ
+輻	pjvws pjuk
+輯	ḑip
+輸	šju šjus
+轄	ꝁaz hãt
+輾	tjẽnq njẽns
+轂	kuk
+轅	hyan
+輿	jo jos
+轉	tyẽnq tyẽns
+轍	djẽt
+轔	lin lins
+轎	cjẽw cjẽws
+轟	xwẽg xwẽgs
+轡	pĩs
+辛	sin
+辜	ku
+辟	bjek pjek ꝑjek
+辣	lat	辢
+辨	bjẽnq bẽns
+辦	bẽns
+辭	zjv
+辯	bjẽnq
+辰	din
+辱	njok
+農	nog
+迂	hju qju qjuq
+迆	je jeq
+迅	sins syins
+迄	xjvt
+巡	zyin
+迎	gjãg gjãgs
+返	pjanq
+近	cjvnq cjvns
+述	žyit
+迦	kja kã
+迢	dew
+迪	dek
+迥	hwegq
+迭	det
+迫	pãk
+送	sugs
+逆	gjãk
+迷	mej
+退	ŧwvjs
+迺	nvjq
+迴	hwvj hwvjs
+逃	daw
+追	tyĩ
+逅	hvws
+這	gjẽns
+逍	sjew
+通	ŧug
+逗	drjus dvws
+連	ljen
+速	suk
+逝	djez
+逐	drjuk
+逕	kegs
+逞	ŧjẽgq
+造	ḑawq ṯaws
+透	ŧvws šjuk
+逢	bjog
+逖	ŧek
+逛	kyagq
+途	du
+逮	dejs dvjs
+逵	cyĩ
+週	tjvw	周
+逸	it
+進	ţins
+運	hyvns
+遊	jvw
+道	dawq
+遂	zyis
+達	ŧat dat
+逼	pjṽk
+違	hyvj
+遐	hã
+遇	gjus
+遏	qat
+過	kwa kwas
+遍	pens
+遑	hwag
+逾	ju
+遁	dwvnq dwvns
+遠	hyanq hyans
+遘	kvws
+遜	swvns
+遣	ꝁjenq ꝁjens
+遙	jew
+遞	dejq dejs
+適	šjek tjek tek
+遮	tja
+遨	gaw
+遭	ţaw
+遷	ṯjen
+遵	ţyin
+遴	lins
+選	syenq syens
+遲	dĩ
+遼	lew
+遺	yi yis
+避	bjes
+遽	cjos
+還	hwãn zyen
+邁	mãz
+邂	hẽs
+邀	kew qjew
+邇	njeq
+邊	pen
+邐	ljeq
+邏	las
+邑	qĩp
+邕	qjog
+邢	ꝁen heg
+邪	ja zja
+邦	põg
+那	na naq nas
+邵	djews
+邸	tejq
+邱	ꝁjvw
+郊	kãw
+郎	lag
+郁	qjuk
+郡	cyvns
+部	buq bvwq
+郭	kwak
+都	tu
+鄂	gak
+郵	hjvw
+鄉	xjag
+鄒	ţjṽw
+鄙	pĩq
+鄰	lin
+鄭	djẽgs
+鄧	dvgs
+鄱	ba
+鄹	ţjṽw ḑjuq
+酉	jvwq
+酋	ḑjvw
+酊	tegq
+酒	ţjvwq
+配	ꝑvjs
+酌	tjak
+酗	xjus
+酣	ham
+酥	su
+酬	djvw
+酪	lak
+酩	megq
+酵	kãws
+酸	swan
+酷	ꝁok
+醇	dyin
+醉	ţyis
+醋	ṯus
+醃	qjẽm qjam
+醒	seg segq segs
+醣	-
+醞	qyvnq qyvns
+醜	ŧjvwq
+醫	qjv
+醬	ţjags
+醺	xyvn
+釀	njãgs
+釁	xĩns
+采	ṯvjq
+釉	-
+釋	šjek
+里	ljvq
+重	djõg djõgq djõgs
+野	djoq jaq
+量	ljag ljags
+釐	ljv
+金	kĩm
+釘	teg tegs
+針	tim tims
+釗	kew tjew
+釜	bjuq
+釵	ṯẽ
+釦	ꝁvwq
+釣	tews
+釧	ŧyens
+鈔	ṯãw ṯãws
+鈣	-
+鈕	njṽwq
+鈉	nyez
+鈞	kyin
+鈍	dwvns
+鈐	cjẽm
+鈷	kuq
+鉗	cjẽm
+鈸	bat
+鈽	-
+鉀	kap kãp
+鈾	-
+鉛	yen
+鉋	bãw bãws
+鉤	kvw
+鉑	-
+鈴	leg
+鉸	kãw kãwq kãws
+銬	-
+銀	gĩn
+銅	dug
+銘	meg
+銖	dju
+鉻	lak kãk
+銓	ṯyen
+銜	hãm
+鋅	-
+銻	dej
+銷	sjew
+鋪	ꝑju ꝑu ꝑus
+鋤	ḑjõ
+鋁	-
+銳	yez dwaz
+銼	ḑwa ṯwas ḑuk
+鋒	ꝑjog
+錠	degs tegs
+錶	pjẽwq	表
+鋸	kjos
+錳	-
+錯	ṯus ṯak
+錢	ḑjen ţjenq
+鋼	kag kags
+錫	sek
+錄	ljok
+錚	ṯẽg
+錐	tyi
+錦	kĩmq
+鍍	du dus
+鎂	-
+錨	-
+鍵	cjẽn cjanq cjẽnq
+鍊	lens
+鍥	ket ꝁet
+鍋	kwa
+錘	dyẽ dyẽs
+鍾	tjog
+鍬	ṯjew	鍫
+鍛	twans
+鍰	hwãn
+鎔	jog
+鎊	ꝑag
+鎖	swaq
+鎢	qu
+鎳	-
+鎮	tĩn tĩns
+鏡	kjãgs
+鏑	tek
+鏟	ṯẽnq ṯãns
+鏃	ţuk
+鏈	ŧjẽn ljen
+鏜	ŧag
+鏝	man mans
+鏖	qaw
+鏢	ꝑjew
+鏍	lwa	𨰠
+鏘	ṯjag
+鏤	lju lvws
+鏗	ꝁẽg
+鐘	tjog
+鐃	nãw
+鏽	-
+鐮	ljem
+鐳	lwvj
+鐵	ŧet
+鐺	tag ṯãg
+鐸	dak
+鐲	djok dõk
+鑄	tjus
+鑑	kãm kãms
+鑒	kãms
+鑣	pjẽw
+鑠	šjak
+鑲	njag sjag njãg
+鑰	jak
+鑽	ţwan ţwans
+鑾	lwan
+鑼	la
+鑿	ḑuk ţak ḑak
+長	djãg tjãgq djãgs
+門	mvn
+閂	swãn	𣟴
+閃	šjemq šjems
+閉	pejs pet
+閔	mĩnq
+閏	nyins
+開	ꝁvj
+閑	hẽn
+間	kẽn kẽns	閒
+閒	kẽn kẽns
+閘	kap qãp
+閡	gvjs
+閨	kwej
+閩	mĩn mjvn
+閣	kak
+閥	bjat
+閤	kvp
+閭	ljo
+閱	yet
+閻	jem
+闊	ꝁwat
+闋	ꝁwet
+闌	lan
+闈	hyvj
+闆	pãnq	板
+闔	hap
+闖	ŧĩms
+闐	den dens
+關	kwãn
+闡	ŧjenq
+闢	bjek
+阜	bjvwq
+阡	ṯen
+防	bjag bjags
+阮	gyan gyanq
+阱	ḑjegq
+阪	pjanq bãnq
+陀	da
+阿	qa
+阻	ţjõq ţjõs
+附	bjus
+限	hẽnq
+陋	lvws
+陌	mãk
+降	hõg kõgs
+院	hwan hyẽns
+陣	dĩns
+陡	tvwq
+陛	bejq
+陝	šjemq
+除	djõ djõs
+陪	bvj
+陵	ljvg
+陳	dĩn dĩns
+陸	ljuk
+陰	qĩm
+陴	bje
+陶	jew daw
+陷	hẽms
+隊	dwvjs
+階	kẽj
+隋	zye ŧwaq
+陽	jag
+隅	gju
+隆	ljug
+隍	hwag
+陲	dye
+隘	qẽs
+隔	kẽk
+隕	hyĩnq
+隙	ꝁjãk
+障	tjag tjags
+際	ţjez
+隧	zyis
+隨	zye
+險	xjẽmq
+隱	qjvnq qjvns
+隴	ljogq
+隸	lejs
+隻	tjek
+雀	ţjak
+雁	gãns
+雅	gãq
+雄	hjug
+雋	ḑyenq
+集	ḑip
+雇	huq kus
+雍	qjog qjogs
+雉	dĩq
+雌	ṯje
+雕	tew
+雖	syi
+雜	ḑvp
+雙	sõg
+雛	ḑrju
+雞	kej
+離	lje ljes lejs
+難	nan nans
+雨	hjuq hjus
+雪	syet
+雯	mjvn
+雲	hyvn
+雷	lwvj
+電	dens
+雹	bõk
+零	len leg legs
+需	sju
+霄	sjew
+霆	deg degq
+震	tins
+霉	mĩ	黴
+霎	sjẽp sẽp
+霑	tjẽm
+霖	lim
+霍	xwak
+霓	gej gejs get
+霏	ꝑjvj
+霜	sjãg
+霞	hã
+霪	im
+霧	mjus
+霸	pãs
+霹	ꝑek
+露	lus
+霽	ţejs
+霾	mẽj
+靂	lek
+靈	leg
+靄	qaz qat
+青	ṯeg
+靖	ḑjegq
+靛	dens	淀
+靜	ḑjegq
+非	pjvj
+靠	ꝁaws
+靡	mjẽq
+面	mjens
+靦	ŧenq
+靨	qjep
+革	kẽk
+靴	xya
+靶	pãs
+靼	tat tjet
+鞅	qjagq
+鞍	qan	鞌
+鞋	hẽ hẽj
+鞏	kjogq
+鞘	sãw sjews
+鞠	kjuk ꝁjuk cjuk
+鞣	njvw njvws
+鞦	ṯjvw
+鞭	pjen
+韃	ŧat	撻
+韁	kjag
+韆	ṯjen
+韋	hyvj
+韌	nins
+韓	han	𩏑
+韜	ŧaw
+韭	kjvwq
+音	qĩm
+章	tjag
+竟	kjãgs
+韶	djew
+韻	hyĩns hyvns
+響	xjagq
+頁	het
+頂	tegq
+頃	ꝁyeg ꝁyegq
+項	hõgq
+順	žyins
+須	sju
+預	jos
+頑	gwãn
+頓	twvns
+頊	gjok xjok
+頒	bjvn pãn
+頌	jog zjogs
+頗	ꝑa ꝑaq ꝑas
+領	ljegq
+頡	kẽt het
+頰	kep
+頸	cjeg kjegq
+頻	bin
+頷	hvm hvmq
+頭	dvw
+頹	dwvj
+頤	jv
+顆	ꝁwaq
+額	gãk
+顏	gãn
+題	dej dejs
+顎	gak
+顓	tyen
+類	lyis
+願	gyans
+顛	ten ŧens
+顧	kus
+顫	tjens
+顯	xenq
+顰	bin
+顱	lu
+風	pjug pjugs
+颯	svp
+颱	-
+颳	kwãt	刮
+颶	-
+颺	jag jags
+颼	sjṽw
+飄	bjew ꝑjew
+飛	pjvj
+食	jvs žjvk
+飢	kĩ
+飧	swvn
+飪	nimq
+飯	bjanq bjans
+飩	dwvn
+飲	qĩmq qĩms
+飭	ŧjṽk
+飼	zjvs
+飴	jv
+飽	pãwq
+飾	šjvk
+餃	-
+餅	pjegq
+餌	njvs
+餉	šjags
+養	jagq jags
+餓	gas
+餒	nwvjq
+餘	jo
+餐	ṯan
+館	kwans
+餞	ḑjenq ḑjens
+餛	hwvn
+餡	-
+餵	-
+餾	ljvw ljvws
+餿	sjṽw
+餽	cyĩs
+饅	man
+饒	njew njews
+饑	kjvj
+饜	qjem qjems
+饞	ḑẽm
+首	šjvwq šjvws
+香	xjag
+馥	bjuk bjṽk
+馨	xeg
+馬	mãq
+馮	bjug bjṽg
+馭	gjos
+馳	djẽ
+馱	da das
+馴	zyin
+駁	põk
+駝	da
+駐	trjus
+駟	sis
+駛	sjṽq sjṽs
+駑	nu
+駕	kãs
+駒	kju
+駙	bjus
+駭	hẽjq
+駢	ben
+駱	lak
+騁	ŧjẽgq
+駿	ţyins
+騎	cjẽ cjẽs
+騖	mjus
+騙	ꝑjens	騗
+騫	ꝁjẽn
+騰	dvg
+騷	saw
+驅	ꝁju ꝁjus
+驃	bjews
+驀	mãk
+騾	lwa
+驕	kjẽw
+驚	kjãg
+驛	jek
+驗	gjẽms
+驟	ḑjṽws
+驢	ljo
+驥	kĩs
+驪	lje lej
+骨	kwvt
+骯	hagq ꝁagq
+骰	dvw
+骷	-
+骸	hẽj
+骼	kãk
+髏	lvw
+髒	ţagq
+髓	syeq
+體	ŧejq
+高	kaw
+髦	maw
+髮	pjat
+髯	njem njems
+髻	kejs
+髭	ţje	頿
+鬃	ḑog ḑõg
+鬆	sog sjog ṯjog sugs
+鬍	-
+鬚	sju
+鬢	pins
+鬥	tvws
+鬧	nãws
+鬨	hugs hõgs
+鬱	qyvt
+鬲	kẽk lek
+鬼	kyvjq
+魁	ꝁwvj
+魂	hwvn	䰟
+魅	mĩs
+魄	ŧak ꝑãk
+魏	gyvjs
+魔	ma
+魘	qjemq qjep
+魚	gjo
+魷	-
+魯	luq
+鮑	bãwq
+鮮	sjen sjenq sjens
+鮫	kãw
+鮪	hyĩq
+鯊	sã
+鯉	ljvq
+鯽	ţjek ţjvk
+鯨	cjãg
+鯧	ŧjag
+鰓	svj
+鰍	ṯjvw
+鰭	ci
+鰥	kwẽn kwẽns
+鱉	pjet	鼈
+鰱	ljen
+鰾	bjewq
+鰻	man mjans
+鱔	djenq	鱓
+鱗	lin
+鱖	kyẽz kyat
+鱷	gak	𧊜
+鱸	lu
+鳥	tewq
+鳩	kjvw
+鳴	mjãg
+鳶	yen
+鳳	bjugs
+鴆	dĩms
+鴉	qã
+鴕	-
+鴣	ku
+鴦	qjag qag
+鴨	qãp
+鴒	leg
+鴛	qyan qwvn
+鴻	hug hugq
+鴿	kvp
+鵑	kwen
+鵝	ga
+鵠	hok
+鶉	dyin
+鵡	mjuq
+鵲	ṯjak
+鵪	qvm	䳺
+鵬	bvg
+鶯	qẽg
+鶴	hak
+鷂	jew jews
+鷓	tjas
+鷗	qvw
+鷥	-
+鷹	qjvg
+鷺	lus
+鸚	qẽg
+鸞	lwan
+鹹	hẽm
+鹼	ṯjem kẽmq
+鹽	jem jems
+鹿	luk
+麂	kĩq
+麋	mĩ
+麒	cjv
+麗	lje lejs
+麓	luk
+麝	žjas žjek
+麟	lin
+麥	mẽk
+麩	ꝑju
+麴	ꝁjuk
+麵	mens
+麻	mã
+麼	maq
+麾	xyẽ
+黃	hwag
+黍	šjoq
+黎	lej
+黏	njẽm
+黑	xvk
+墨	mvk
+默	mvk
+黔	cĩm cjẽm
+點	temq
+黜	ŧyĩt
+黝	qi qiwq
+黛	dvjs
+黠	hẽt
+黨	tagq
+黯	qẽm qẽmq
+黴	mĩ mvjs
+黷	duk
+鼇	gaw
+鼎	tegq
+鼓	kuq
+鼕	dog
+鼙	bej
+鼠	šjoq
+鼬	jvws
+鼴	qjanq
+鼻	bis
+鼾	xan hans
+齊	ḑej ḑejs
+齋	ţẽj
+齒	ŧjvq
+齟	ḑjõq
+齣	ŧyis ŧyit	出
+齡	leg
+齜	ţjẽ
+齦	gjvn ꝁvnq ꝁẽnq
+齬	gjo gu gjoq
+齪	ṯõk
+齷	qõk
+齲	ꝁjuq
+龍	ljog
+龔	kjog
+龜	kyĩ kjvw
