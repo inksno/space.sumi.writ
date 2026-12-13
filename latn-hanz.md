@@ -1,4 +1,4 @@
-# [language/ltc] latinise
+# language/romanise/middle-chinese
 
 ## syllable
 

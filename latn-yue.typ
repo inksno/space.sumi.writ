@@ -1,4 +1,4 @@
-#set document(title: "romanisation of cantonese")
+#set document(title: "romanise cantonese")
 #set page(paper: "a5", flipped: true)
 #set text(lang: "zh", font: ("Noto Serif", "Noto Serif TC"))
 #set table(stroke: none, align: left + horizon)

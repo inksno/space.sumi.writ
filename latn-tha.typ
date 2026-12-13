@@ -1,4 +1,4 @@
-#set document(title: "thai")
+#set document(title: "romanise thai")
 #set page(paper: "a5", flipped: true)
 #set text(font: ("Noto Serif", "Noto Sans Thai"))
 #set align(center + horizon)

@@ -1,4 +1,4 @@
-# [language/vie] modify orthography
+# language/improve-orthography/vietnamese
 
 | old   | ipa | new   | ascii |
 | ----- | --- | ----- | ----- |

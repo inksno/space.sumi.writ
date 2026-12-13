@@ -1,5 +1,5 @@
 #set page(width: auto, height: auto, margin: 1em)
-#set text(font: ("Noto Serif", "NanumMyeongjo"))
+#set text(font: "Noto Serif")
 
 #table(
   columns: 6,

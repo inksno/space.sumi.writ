@@ -8,7 +8,7 @@
 
 #import "@preview/cetz:0.5.2"
 #import "@preview/fletcher:0.5.8" as fletcher: diagram, edge, node
-#let edge = edge.with(marks: "->")
+#let edge = edge.with(marks: "->", label-sep: 1pt)
 
 #import "@preview/drawstring:0.1.0": *
 #let string-diagram = string-diagram.with(style: (direction: "down"))
@@ -261,57 +261,38 @@
   $F tack.l^α_β G$.
 
   $
-    #diagram(
-      node((0, 0), $C$, name: <C0>),
-      node((1, 1), $D$, name: <D0>),
-      node((2, 0), $C$, name: <C1>),
-      node((3, 1), $D$, name: <D1>),
-      edge(<C0>, <D0>, label: $F$, label-side: right),
-      edge(<D0>, <C1>, label: $G$),
-      edge(<C1>, <D1>, label: $F$),
-      edge(<C0>, <C1>, label: $1_C$),
-      edge(<D0>, <D1>, label: $1_D$, label-side: right),
+    #box(baseline: horizon, diagram(
+      node((0, 0), $α$, shape: rect, stroke: black, name: <a>),
+      node((rel: (1, 1), to: <a>), $β$, shape: rect, stroke: black, name: <b>),
 
-      edge((1, .15), (1, .65), label: $α$),
-      edge((2, .35), (2, .85), label: $β$),
-    ) & =
-        #diagram(
-          node((0, 0), $C$, name: <C0>),
-          node((1, 1), $D$, name: <D0>),
-          node((2, 0), $C$, name: <C1>),
-          node((3, 1), $D$, name: <D1>),
-          edge(<C0>, <D0>, label: $F$, label-side: right),
-          edge(<C1>, <D1>, label: $F$),
-          edge(<C0>, <C1>, label: $1_C$),
-          edge(<D0>, <D1>, label: $1_D$, label-side: right),
+      edge(<a>, (rel: (0, -1)), label: $1_C$, marks: (), dash: "dotted"),
+      edge(<a>, (rel: (0, 2)), label: $F$, marks: (), label-side: left),
+      edge(<a>, <b>, label: $G$, marks: ()),
+      edge(<b>, (rel: (0, -2)), label: $F$, marks: ()),
+      edge(<b>, (rel: (0, 1)), label: $1_D$, marks: (), dash: "dotted", label-side: left),
+    ))
+    space.quad & =space.quad
+                 #box(baseline: horizon, diagram(
+                   node((0, 0), $1_F$, shape: rect, stroke: (dash: "dotted"), name: <1>),
+                   edge(<1>, (rel: (0, -1)), label: $F$, marks: ()),
+                   edge(<1>, (rel: (0, 1)), label: $F$, marks: (), label-side: left),
+                 )) \
+    #box(baseline: horizon, diagram(
+      node((0, 0), $β$, shape: rect, stroke: black, name: <b>),
+      node((rel: (1, -1), to: <b>), $α$, shape: rect, stroke: black, name: <a>),
 
-          edge((1.5, .2), (1.5, .8), label: $1_F$),
-        ) \
-    #diagram(
-      node((0, 1), $D$, name: <D0>),
-      node((1, 0), $C$, name: <C0>),
-      node((2, 1), $D$, name: <D1>),
-      node((3, 0), $C$, name: <C1>),
-      edge(<D0>, <C0>, label: $G$),
-      edge(<C0>, <D1>, label: $F$),
-      edge(<D1>, <C1>, label: $G$, label-side: right),
-      edge(<C0>, <C1>, label: $1_C$),
-      edge(<D0>, <D1>, label: $1_D$, label-side: right),
-
-      edge((1, .35), (1, .85), label: $β$),
-      edge((2, .15), (2, .65), label: $α$),
-    ) & = #diagram(
-          node((0, 1), $D$, name: <D0>),
-          node((1, 0), $C$, name: <C0>),
-          node((2, 1), $D$, name: <D1>),
-          node((3, 0), $C$, name: <C1>),
-          edge(<D0>, <C0>, label: $G$),
-          edge(<D1>, <C1>, label: $G$),
-          edge(<C0>, <C1>, label: $1_C$),
-          edge(<D0>, <D1>, label: $1_D$, label-side: right),
-
-          edge((1.5, .2), (1.5, .8), label: $1_G$),
-        )
+      edge(<b>, (rel: (0, -2)), label: $G$, marks: ()),
+      edge(<b>, <a>, label: $F$, marks: (), label-side: right),
+      edge(<a>, (rel: (0, -1)), label: $1_C$, marks: (), dash: "dotted"),
+      edge(<b>, (rel: (0, 1)), label: $1_D$, marks: (), dash: "dotted", label-side: left),
+      edge(<a>, (rel: (0, 2)), label: $G$, marks: (), dash: "dotted", label-side: left),
+    ))
+    space.quad & =space.quad
+                 #box(baseline: horizon, diagram(
+                   node((0, 0), $1_G$, shape: rect, stroke: (dash: "dotted"), name: <1>),
+                   edge(<1>, (rel: (0, -1)), label: $G$, marks: ()),
+                   edge(<1>, (rel: (0, 1)), label: $G$, marks: (), label-side: left),
+                 ))
   $
 ]
 
@@ -341,11 +322,30 @@
     edge(<Fa1>, <b>, label: $forall_α'$, label-side: right),
     edge(<Fa>, <b>, label: $α$),
   ))
+
+  $
+    #string-diagram(serial(parallel(wire($a'$), wire($Δ$, length: 3)), bundle, process($forall_(α')$), wire($F$)))
+    =#string-diagram(serial(
+      parallel(serial(wire($a'$), process($exists^1_f$), wire($a$)), wire($Δ$)),
+      bundle,
+      process($α$),
+      wire($F$),
+    ))
+  $
 ]
 
-#let associator = $op(alpha)$
-#let unitor0 = $op(upsilon_0)$
-#let unitor1 = $op(upsilon_1)$
+#let categorySet = $op("set")$
+#definition[射函手][
+  $a∈C$なら
+  $
+              C & ->^morphisms(s, □) categorySet \
+    overline(C) & ->^morphisms(□, t) categorySet \
+  $
+]
+
+#let associator = $op(α)$
+#let unitor0 = $op(ε_0)$
+#let unitor1 = $op(ε_1)$
 #definition[單群圈][
   $
     C times C & ->^⊗ C \

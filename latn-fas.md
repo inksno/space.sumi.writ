@@ -1,4 +1,4 @@
-# [language/fas] latinise
+# language/romanise/persian
 
 | arab | latn    |
 | ---- | ------- |

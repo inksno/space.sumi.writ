@@ -1,4 +1,4 @@
-#set document(title: "vietnamese orŧograꝑy modification")
+#set document(title: "improve vietnamese orthography")
 #set page(paper: "a5")
 #set text(lang: "vi", font: "Noto Serif")
 #set table(stroke: none, align: left + horizon)

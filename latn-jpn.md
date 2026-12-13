@@ -1,4 +1,4 @@
-# [language/jpn] latinise
+# language/romanise/japanese
 
 ## vowel
 

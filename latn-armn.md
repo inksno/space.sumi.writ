@@ -1,4 +1,4 @@
-# [language/arm] latinise
+# language/romanise/armenian
 
 | armn | latn |
 | ---- | ---- |

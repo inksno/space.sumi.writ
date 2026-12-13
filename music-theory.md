@@ -1,4 +1,4 @@
-# [fact] 音樂理論
+# fact/音樂理論
 
 ## 和音名 chord name
 

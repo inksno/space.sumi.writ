@@ -1,4 +1,4 @@
-# [language/fra] inflect
+# language/inflect/french
 
 | aim-er      | je    | tu     | il   | nous     | vous    | ils    |
 | ----------- | ----- | ------ | ---- | -------- | ------- | ------ |

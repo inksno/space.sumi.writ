@@ -1,4 +1,4 @@
-# [language/san] latinise
+# language/romanise/sanskrit
 
 | deva | latn |
 | ---- | ---- |

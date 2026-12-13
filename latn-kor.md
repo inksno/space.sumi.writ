@@ -1,4 +1,4 @@
-# [language/kor] latinise
+# language/romanise/korean
 
 | old | new |
 | --- | --- |

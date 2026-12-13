@@ -1,4 +1,4 @@
-# [fact] 差別主義者
+# fact/差別主義者
 
 <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">泥酔は合意ではないとかはまぁわかるんだけど、「だから明確に合意がない場合は絶対ダメ！！」ってなるのどうなんだ
 現実問題として世の中には明確に合意する女子ばかりではなくて、多くの人はなんとなく、合意があるんだか無いんだか曖昧なままセックスに至ってる気がする。</p>&mdash; イヌ息子 (@inu_musuko) <a href="https://x.com/inu_musuko/status/1107456316216270851?ref_src=twsrc%5Etfw">March 18, 2019</a></blockquote>
@@ -97,4 +97,7 @@
 <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
 
 <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">石破達は是非離党して共産党とか中道とかに合流するか新党立ち上げて欲しい、記録的支持率叩き出して笑わせて欲しい</p>&mdash; 中田春平 (@robonakata) <a href="https://x.com/robonakata/status/2084461890840007079?ref_src=twsrc%5Etfw">August 4, 2026</a></blockquote>
+<script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">旦那とVIVANTの映画見に行ったんだけど終わった後入った飯屋で旦那の上司の不倫現場遭遇しちゃって映画の感想戦どころじゃなくなった</p>&mdash; 大上ｺﾐﾃｨｱ158 ほ08b (@akkkakkka2323) <a href="https://x.com/akkkakkka2323/status/2131389282271256953?ref_src=twsrc%5Etfw">December 11, 2026</a></blockquote>
 <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>

@@ -1,4 +1,4 @@
-# [language/yue] latinise
+# language/romanise/cantonese
 
 ## initial
 

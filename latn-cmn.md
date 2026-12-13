@@ -1,4 +1,4 @@
-# [language/cmn] latinise
+# language/romanise/mandarin
 
 ## consonant
 

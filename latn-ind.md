@@ -1,4 +1,4 @@
-# [language/ind] modify orthography
+# language/improve-orthography/indonesian
 
 | old   | new    |
 | ----- | ------ |
